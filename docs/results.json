@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23 23:47",
- "universe": 40,
- "stage1": 9,
- "stage2": 9,
- "finmind_calls": 37,
+ "generated_at": "2026-12-24 00:13",
+ "universe": 200,
+ "stage1": 37,
+ "stage2": 37,
+ "finmind_calls": 149,
  "weights": {
   "base": 12,
   "volume_dry": 10,
@@ -58,96 +58,232 @@
  },
  "items": [
   {
-   "code": "1210",
-   "name": "大成",
+   "code": "1537",
+   "name": "廣隆",
    "market": "twse",
-   "industry": "食品工業",
-   "group": "食品工業",
-   "score": 50.7,
-   "coverage": 1.0,
-   "close": 52.4,
+   "industry": "電機機械",
+   "group": "電機機械",
+   "score": 60.4,
+   "coverage": 0.92,
+   "close": 112.0,
    "date": "2026-12-23",
    "trigger": {
     "fired": false,
     "detail": ""
    },
-   "flags": [],
+   "flags": [
+    "題材未被發現"
+   ],
    "signals": {
     "base": {
-     "score": 0.9166667200255612,
-     "detail": "約 50 週箱型整理，區間 47.66–55.60（振幅 17%），現價位於箱內 60%",
+     "score": 0.9253861124481635,
+     "detail": "約 50 週箱型整理，區間 105.50–121.24（振幅 15%），現價位於箱內 41%",
      "metrics": {
       "days": 250.0,
-      "range": 0.1667,
-      "box_high": 55.6043,
-      "box_low": 47.6609,
-      "pos": 0.5966,
-      "prior_drop": 0.0737
+      "range": 0.1492,
+      "box_high": 121.2435,
+      "box_low": 105.5,
+      "pos": 0.4129,
+      "prior_drop": 0.1802
      }
     },
     "volume_dry": {
-     "score": 0.8794425207424406,
-     "detail": "20日均量為年均量的 50%；近60日出現一年最低量（窒息量）",
+     "score": 0.666531517086433,
+     "detail": "20日均量為年均量的 69%；近60日出現一年最低量（窒息量）",
      "metrics": {
-      "ratio": 0.5033,
+      "ratio": 0.6858,
       "choke": true,
-      "avg20_lots": 1075.039
+      "avg20_lots": 60.8665
      }
     },
     "ma_squeeze": {
-     "score": 0.5869393259677635,
-     "detail": "5/10/20/60日均線差距 1.9%，近20日有 20 日差距 ≤ 4%；偏多（中期>長期）；60日線上揚",
+     "score": 0.4272321428571429,
+     "detail": "5/10/20/60日均線差距 0.9%，近20日有 19 日差距 ≤ 4%；未成多頭排列；60日線下彎",
      "metrics": {
-      "spread": 0.0191,
+      "spread": 0.0089,
       "full_bull": false,
-      "days_tight": 20.0,
-      "ma_long_slope": 0.0011
+      "days_tight": 19.0,
+      "ma_long_slope": -0.005
      }
     },
     "margin": {
-     "score": 0.19389312977099235,
-     "detail": "融資餘額 611 張，60日 +19%",
-     "metrics": {
-      "balance": 611.0,
-      "chg60": 0.1864,
-      "near_low": false
-     }
+     "score": null,
+     "detail": "融資餘額過小，不具參考性",
+     "metrics": {}
     },
     "smart_money": {
-     "score": 0.6307227936894194,
-     "detail": "法人近20日淨買 +4,812 張（占量 +22.4%，70% 天買超）；60日資金流 CMF +0.04",
+     "score": 0.057142857142857155,
+     "detail": "法人近20日淨買 -95 張（占量 -7.8%，50% 天買超）；60日資金流 CMF -0.13",
      "metrics": {
-      "cmf": 0.0448,
+      "cmf": -0.1332,
       "branch_ratio": null
      }
     },
     "turnaround": {
-     "score": 0.4443181818181819,
-     "detail": "過去兩年有 41% 月份營收年減；一年前的近12月營收較前一年 -1%",
+     "score": 0.8306818181818183,
+     "detail": "過去兩年有 59% 月份營收年減；一年前的近12月營收較前一年 -16%",
      "metrics": {
-      "neg_ratio": 0.4091,
-      "ttm_drop": -0.015,
+      "neg_ratio": 0.5909,
+      "ttm_drop": -0.16,
       "loss": false
      }
     },
     "yoy_turn": {
      "score": 0.5,
-     "detail": "2026/11 營收 YoY +12.1%（前5月平均 +15.0%），MoM +2.8%",
+     "detail": "2026/11 營收 YoY +25.4%（前5月平均 +17.0%），MoM +4.5%",
      "metrics": {
-      "yoy": 0.121,
-      "prev_avg": 0.1497,
-      "mom": 0.0276,
+      "yoy": 0.254,
+      "prev_avg": 0.1703,
+      "mom": 0.0447,
       "turned": false
      }
     },
     "valuation": {
-     "score": 0.5831699887778092,
-     "detail": "股價位於 3 年區間 49%；PBR 1.63（4 年百分位 2%）；PER 12.4",
+     "score": 0.7906873879566914,
+     "detail": "股價位於 3 年區間 17%；PBR 2.08（4 年百分位 2%）；PER 13.1",
      "metrics": {
-      "price_pos": 0.4874,
-      "pbr": 1.63,
-      "pbr_pct": 0.0222,
-      "per": 12.39
+      "price_pos": 0.1729,
+      "pbr": 2.08,
+      "pbr_pct": 0.023,
+      "per": 13.1
+     }
+    },
+    "theme": {
+     "score": 0.4,
+     "detail": "產業別落在題材範圍：綠能/儲能（未經人工確認）",
+     "metrics": {
+      "themes": [
+       "綠能/儲能"
+      ]
+     }
+    },
+    "big_holder": {
+     "score": 0.7669342080243384,
+     "detail": "近 8 週千張大戶 43.34% → 44.28%（+0.94 個百分點，100% 週上升）；股東人數 -1.6%",
+     "metrics": {
+      "d_pct": 0.94,
+      "up_ratio": 1.0,
+      "d_holders": -0.0157
+     }
+    },
+    "insider": {
+     "score": 0.19464887294400324,
+     "detail": "董監持股月變動 -0.23%，近3個月 +0.97%",
+     "metrics": {
+      "chg": -0.0023,
+      "chg3": 0.0097
+     }
+    },
+    "media": {
+     "score": 0.9318181818181819,
+     "detail": "近90日新聞約 6 則；PTT 股板近90日 0 篇",
+     "metrics": {
+      "news": 6.0,
+      "ptt": 0.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E5%BB%A3%E9%9A%86%201537&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E5%BB%A3%E9%9A%86",
+    "dcard": "https://www.dcard.tw/search?query=%E5%BB%A3%E9%9A%86&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E5%BB%A3%E9%9A%86",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1537"
+   }
+  },
+  {
+   "code": "1325",
+   "name": "恆大",
+   "market": "twse",
+   "industry": "塑膠工業",
+   "group": "塑膠工業",
+   "score": 60.2,
+   "coverage": 1.0,
+   "close": 25.6,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [
+    "營收轉正"
+   ],
+   "signals": {
+    "base": {
+     "score": 0.7263736263736263,
+     "detail": "約 42 週箱型整理，區間 22.75–31.00（振幅 36%），現價位於箱內 35%；整理前高點比箱頂高 50%，屬跌深後打底",
+     "metrics": {
+      "days": 210.0,
+      "range": 0.3626,
+      "box_high": 31.0,
+      "box_low": 22.75,
+      "pos": 0.3455,
+      "prior_drop": 0.4963
+     }
+    },
+    "volume_dry": {
+     "score": 1.0,
+     "detail": "20日均量為年均量的 36%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.3576,
+      "choke": true,
+      "avg20_lots": 200.3136
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.0,
+     "detail": "5/10/20/60日均線差距 6.0%，近20日有 0 日差距 ≤ 4%；未成多頭排列；60日線下彎",
+     "metrics": {
+      "spread": 0.0604,
+      "full_bull": false,
+      "days_tight": 0.0,
+      "ma_long_slope": -0.0084
+     }
+    },
+    "margin": {
+     "score": 0.6291079812206573,
+     "detail": "融資餘額 1,834 張，60日 -8%；處於近120日低點",
+     "metrics": {
+      "balance": 1834.0,
+      "chg60": -0.0775,
+      "near_low": true
+     }
+    },
+    "smart_money": {
+     "score": 0.4685714285714287,
+     "detail": "法人近20日淨買 +306 張（占量 +7.6%，55% 天買超）；60日資金流 CMF -0.33",
+     "metrics": {
+      "cmf": -0.3267,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 1.0,
+     "detail": "過去兩年有 82% 月份營收年減；一年前的近12月營收較前一年 -12%；目前本益比為負/不適用（虧損中）",
+     "metrics": {
+      "neg_ratio": 0.8182,
+      "ttm_drop": -0.1195,
+      "loss": true
+     }
+    },
+    "yoy_turn": {
+     "score": 1.0,
+     "detail": "2026/11 營收 YoY +5.3%（前5月平均 -14.7%），MoM +19.1%",
+     "metrics": {
+      "yoy": 0.0532,
+      "prev_avg": -0.1474,
+      "mom": 0.1914,
+      "turned": true
+     }
+    },
+    "valuation": {
+     "score": 0.6773010414305016,
+     "detail": "股價位於 3 年區間 20%；PBR 0.85（4 年百分位 41%）；PER 不適用（虧損）",
+     "metrics": {
+      "price_pos": 0.2018,
+      "pbr": 0.85,
+      "pbr_pct": 0.4066,
+      "per": 0.0
      }
     },
     "theme": {
@@ -156,12 +292,414 @@
      "metrics": {}
     },
     "big_holder": {
-     "score": 0.2451213915618078,
-     "detail": "近 8 週千張大戶 61.37% → 61.39%（+0.02 個百分點，57% 週上升）；股東人數 -1.6%",
+     "score": 0.6504944142938375,
+     "detail": "近 8 週千張大戶 44.90% → 45.83%（+0.93 個百分點，86% 週上升）；股東人數 -0.3%",
      "metrics": {
-      "d_pct": 0.02,
-      "up_ratio": 0.5714,
-      "d_holders": -0.0155
+      "d_pct": 0.93,
+      "up_ratio": 0.8571,
+      "d_holders": -0.003
+     }
+    },
+    "insider": {
+     "score": 0.17656251790668875,
+     "detail": "董監持股月變動 +0.22%，近3個月 +0.22%",
+     "metrics": {
+      "chg": 0.0022,
+      "chg3": 0.0022
+     }
+    },
+    "media": {
+     "score": 0.48376623376623373,
+     "detail": "近90日新聞約 10 則；PTT 股板近90日 6 篇",
+     "metrics": {
+      "news": 10.0,
+      "ptt": 6.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E6%81%86%E5%A4%A7%201325&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E6%81%86%E5%A4%A7",
+    "dcard": "https://www.dcard.tw/search?query=%E6%81%86%E5%A4%A7&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E6%81%86%E5%A4%A7",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1325"
+   }
+  },
+  {
+   "code": "1733",
+   "name": "五鼎",
+   "market": "twse",
+   "industry": "化學生技醫療、生技醫療業",
+   "group": "化學生技醫療",
+   "score": 59.4,
+   "coverage": 1.0,
+   "close": 31.3,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [],
+   "signals": {
+    "base": {
+     "score": 0.899419704246166,
+     "detail": "約 50 週箱型整理，區間 26.97–32.40（振幅 20%），現價位於箱內 80%",
+     "metrics": {
+      "days": 250.0,
+      "range": 0.2012,
+      "box_high": 32.4,
+      "box_low": 26.9739,
+      "pos": 0.7973,
+      "prior_drop": 0.1728
+     }
+    },
+    "volume_dry": {
+     "score": 0.7318276278164921,
+     "detail": "20日均量為年均量的 63%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.6299,
+      "choke": true,
+      "avg20_lots": 98.0988
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.3,
+     "detail": "5/10/20/60日均線差距 4.4%，近20日有 18 日差距 ≤ 4%；完全多頭排列；60日線下彎",
+     "metrics": {
+      "spread": 0.0441,
+      "full_bull": true,
+      "days_tight": 18.0,
+      "ma_long_slope": -0.0003
+     }
+    },
+    "margin": {
+     "score": 0.49524456020674124,
+     "detail": "融資餘額 1,908 張，60日 -14%",
+     "metrics": {
+      "balance": 1908.0,
+      "chg60": -0.1355,
+      "near_low": false
+     }
+    },
+    "smart_money": {
+     "score": 0.4685714285714287,
+     "detail": "法人近20日淨買 +191 張（占量 +9.7%，55% 天買超）；60日資金流 CMF -0.22",
+     "metrics": {
+      "cmf": -0.2234,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.8306818181818183,
+     "detail": "過去兩年有 59% 月份營收年減；一年前的近12月營收較前一年 +10%",
+     "metrics": {
+      "neg_ratio": 0.5909,
+      "ttm_drop": 0.1011,
+      "loss": false
+     }
+    },
+    "yoy_turn": {
+     "score": 0.5,
+     "detail": "2026/11 營收 YoY +23.8%（前5月平均 +2.7%），MoM +29.9%",
+     "metrics": {
+      "yoy": 0.2384,
+      "prev_avg": 0.0266,
+      "mom": 0.2992,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.23772103960759683,
+     "detail": "股價位於 3 年區間 51%；PBR 1.67（4 年百分位 64%）；PER 16.8",
+     "metrics": {
+      "price_pos": 0.5087,
+      "pbr": 1.67,
+      "pbr_pct": 0.6444,
+      "per": 16.83
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.6285714285714286,
+     "detail": "近 8 週千張大戶 32.49% → 33.54%（+1.05 個百分點，71% 週上升）；股東人數 +0.2%",
+     "metrics": {
+      "d_pct": 1.05,
+      "up_ratio": 0.7143,
+      "d_holders": 0.0023
+     }
+    },
+    "insider": {
+     "score": 1.0,
+     "detail": "董監持股月變動 +1.52%，近3個月 +3.76%",
+     "metrics": {
+      "chg": 0.0152,
+      "chg3": 0.0376
+     }
+    },
+    "media": {
+     "score": 0.724025974025974,
+     "detail": "近90日新聞約 12 則；PTT 股板近90日 2 篇",
+     "metrics": {
+      "news": 12.0,
+      "ptt": 2.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E4%BA%94%E9%BC%8E%201733&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E4%BA%94%E9%BC%8E",
+    "dcard": "https://www.dcard.tw/search?query=%E4%BA%94%E9%BC%8E&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E4%BA%94%E9%BC%8E",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1733"
+   }
+  },
+  {
+   "code": "1532",
+   "name": "勤美",
+   "market": "twse",
+   "industry": "電機機械",
+   "group": "電機機械",
+   "score": 58.6,
+   "coverage": 1.0,
+   "close": 21.05,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [
+    "題材未被發現"
+   ],
+   "signals": {
+    "base": {
+     "score": 0.8230198013744044,
+     "detail": "約 50 週箱型整理，區間 19.48–26.38（振幅 35%），現價位於箱內 23%；整理前高點比箱頂高 83%，屬跌深後打底",
+     "metrics": {
+      "days": 250.0,
+      "range": 0.354,
+      "box_high": 26.3797,
+      "box_low": 19.4834,
+      "pos": 0.2272,
+      "prior_drop": 0.8295
+     }
+    },
+    "volume_dry": {
+     "score": 1.0,
+     "detail": "20日均量為年均量的 39%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.3933,
+      "choke": true,
+      "avg20_lots": 222.088
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.17005145514848957,
+     "detail": "5/10/20/60日均線差距 2.8%，近20日有 4 日差距 ≤ 4%；未成多頭排列；60日線下彎",
+     "metrics": {
+      "spread": 0.0276,
+      "full_bull": false,
+      "days_tight": 4.0,
+      "ma_long_slope": -0.012
+     }
+    },
+    "margin": {
+     "score": 0.3594998406090608,
+     "detail": "融資餘額 2,589 張，60日 -8%",
+     "metrics": {
+      "balance": 2589.0,
+      "chg60": -0.0806,
+      "near_low": false
+     }
+    },
+    "smart_money": {
+     "score": 0.48000000000000004,
+     "detail": "法人近20日淨買 +746 張（占量 +16.8%，60% 天買超）；60日資金流 CMF -0.20",
+     "metrics": {
+      "cmf": -0.1954,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.85,
+     "detail": "過去兩年有 45% 月份營收年減；一年前的近12月營收較前一年 -21%",
+     "metrics": {
+      "neg_ratio": 0.4545,
+      "ttm_drop": -0.2123,
+      "loss": false
+     }
+    },
+    "yoy_turn": {
+     "score": 0.4,
+     "detail": "2026/11 營收 YoY +9.6%（前5月平均 +5.6%），MoM -9.1%",
+     "metrics": {
+      "yoy": 0.0955,
+      "prev_avg": 0.0559,
+      "mom": -0.0911,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.8761000000000001,
+     "detail": "股價位於 3 年區間 5%；PBR 0.56（4 年百分位 2%）；PER 22.4",
+     "metrics": {
+      "price_pos": 0.0544,
+      "pbr": 0.56,
+      "pbr_pct": 0.0198,
+      "per": 22.39
+     }
+    },
+    "theme": {
+     "score": 0.4,
+     "detail": "產業別落在題材範圍：綠能/儲能（未經人工確認）",
+     "metrics": {
+      "themes": [
+       "綠能/儲能"
+      ]
+     }
+    },
+    "big_holder": {
+     "score": 0.5191850055949273,
+     "detail": "近 8 週千張大戶 58.62% → 59.12%（+0.50 個百分點，71% 週上升）；股東人數 -1.9%",
+     "metrics": {
+      "d_pct": 0.5,
+      "up_ratio": 0.7143,
+      "d_holders": -0.0193
+     }
+    },
+    "insider": {
+     "score": 0.3797012406991973,
+     "detail": "董監持股月變動 +0.24%，近3個月 +1.16%",
+     "metrics": {
+      "chg": 0.0024,
+      "chg3": 0.0116
+     }
+    },
+    "media": {
+     "score": 0.9318181818181819,
+     "detail": "近90日新聞約 6 則；PTT 股板近90日 1 篇",
+     "metrics": {
+      "news": 6.0,
+      "ptt": 1.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E5%8B%A4%E7%BE%8E%201532&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E5%8B%A4%E7%BE%8E",
+    "dcard": "https://www.dcard.tw/search?query=%E5%8B%A4%E7%BE%8E&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E5%8B%A4%E7%BE%8E",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1532"
+   }
+  },
+  {
+   "code": "1442",
+   "name": "名軒",
+   "market": "twse",
+   "industry": "建材營造",
+   "group": "建材營造",
+   "score": 54.6,
+   "coverage": 1.0,
+   "close": 24.5,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [],
+   "signals": {
+    "base": {
+     "score": 0.8605682485886036,
+     "detail": "約 50 週箱型整理，區間 22.95–29.35（振幅 28%），現價位於箱內 24%；整理前高點比箱頂高 154%，屬跌深後打底",
+     "metrics": {
+      "days": 250.0,
+      "range": 0.2789,
+      "box_high": 29.3499,
+      "box_low": 22.95,
+      "pos": 0.2422,
+      "prior_drop": 1.5368
+     }
+    },
+    "volume_dry": {
+     "score": 1.0,
+     "detail": "20日均量為年均量的 16%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.1566,
+      "choke": true,
+      "avg20_lots": 119.102
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.11645407806448284,
+     "detail": "5/10/20/60日均線差距 3.2%，近20日有 3 日差距 ≤ 4%；未成多頭排列；60日線下彎",
+     "metrics": {
+      "spread": 0.0315,
+      "full_bull": false,
+      "days_tight": 3.0,
+      "ma_long_slope": -0.0221
+     }
+    },
+    "margin": {
+     "score": 1.0,
+     "detail": "融資餘額 1,822 張，60日 -41%；處於近120日低點",
+     "metrics": {
+      "balance": 1822.0,
+      "chg60": -0.4096,
+      "near_low": true
+     }
+    },
+    "smart_money": {
+     "score": 0.34869223738596217,
+     "detail": "法人近20日淨買 +62 張（占量 +2.6%，75% 天買超）；60日資金流 CMF -0.23",
+     "metrics": {
+      "cmf": -0.2316,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.85,
+     "detail": "過去兩年有 73% 月份營收年減；一年前的近12月營收較前一年 -67%",
+     "metrics": {
+      "neg_ratio": 0.7273,
+      "ttm_drop": -0.6718,
+      "loss": false
+     }
+    },
+    "yoy_turn": {
+     "score": 0.5,
+     "detail": "2026/11 營收 YoY +72.8%（前5月平均 +34.0%），MoM +59.7%",
+     "metrics": {
+      "yoy": 0.7277,
+      "prev_avg": 0.3404,
+      "mom": 0.5973,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.9386000000000001,
+     "detail": "股價位於 3 年區間 3%；PBR 1.17（4 年百分位 1%）；PER 12.4",
+     "metrics": {
+      "price_pos": 0.0301,
+      "pbr": 1.17,
+      "pbr_pct": 0.0148,
+      "per": 12.44
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.13781282139184103,
+     "detail": "近 8 週千張大戶 78.76% → 78.37%（-0.39 個百分點，14% 週上升）；股東人數 -2.3%",
+     "metrics": {
+      "d_pct": -0.39,
+      "up_ratio": 0.1429,
+      "d_holders": -0.023
      }
     },
     "insider": {
@@ -173,20 +711,424 @@
      }
     },
     "media": {
-     "score": 0.5649350649350648,
-     "detail": "近90日新聞約 19 則；PTT 股板近90日 2 篇",
+     "score": 0.7922077922077921,
+     "detail": "近90日新聞約 9 則；PTT 股板近90日 2 篇",
      "metrics": {
-      "news": 19.0,
+      "news": 9.0,
       "ptt": 2.0
      }
     }
    },
    "links": {
-    "news": "https://news.google.com/search?q=%E5%A4%A7%E6%88%90%201210&hl=zh-TW",
-    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E5%A4%A7%E6%88%90",
-    "dcard": "https://www.dcard.tw/search?query=%E5%A4%A7%E6%88%90&forum=stock",
-    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E5%A4%A7%E6%88%90",
-    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1210"
+    "news": "https://news.google.com/search?q=%E5%90%8D%E8%BB%92%201442&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E5%90%8D%E8%BB%92",
+    "dcard": "https://www.dcard.tw/search?query=%E5%90%8D%E8%BB%92&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E5%90%8D%E8%BB%92",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1442"
+   }
+  },
+  {
+   "code": "1414",
+   "name": "東和",
+   "market": "twse",
+   "industry": "紡織纖維",
+   "group": "紡織纖維",
+   "score": 54.4,
+   "coverage": 1.0,
+   "close": 18.45,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [
+    "營收轉正"
+   ],
+   "signals": {
+    "base": {
+     "score": 0.6035206096289206,
+     "detail": "約 28 週箱型整理，區間 15.95–20.50（振幅 29%），現價位於箱內 55%；整理前高點比箱頂高 30%，屬跌深後打底",
+     "metrics": {
+      "days": 140.0,
+      "range": 0.2853,
+      "box_high": 20.5,
+      "box_low": 15.95,
+      "pos": 0.5495,
+      "prior_drop": 0.3013
+     }
+    },
+    "volume_dry": {
+     "score": 0.817765626065341,
+     "detail": "20日均量為年均量的 56%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.5562,
+      "choke": true,
+      "avg20_lots": 142.8887
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.5168247289170081,
+     "detail": "5/10/20/60日均線差距 3.5%，近20日有 20 日差距 ≤ 4%；完全多頭排列；60日線上揚",
+     "metrics": {
+      "spread": 0.0351,
+      "full_bull": true,
+      "days_tight": 20.0,
+      "ma_long_slope": 0.003
+     }
+    },
+    "margin": {
+     "score": 0.2277992277992278,
+     "detail": "融資餘額 843 張，60日 +22%",
+     "metrics": {
+      "balance": 843.0,
+      "chg60": 0.2165,
+      "near_low": false
+     }
+    },
+    "smart_money": {
+     "score": 0.5840177360758932,
+     "detail": "法人近20日淨買 +22 張（占量 +0.8%，45% 天買超）；60日資金流 CMF +0.37",
+     "metrics": {
+      "cmf": 0.3732,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.85,
+     "detail": "過去兩年有 82% 月份營收年減；一年前的近12月營收較前一年 -12%",
+     "metrics": {
+      "neg_ratio": 0.8182,
+      "ttm_drop": -0.117,
+      "loss": false
+     }
+    },
+    "yoy_turn": {
+     "score": 1.0,
+     "detail": "2026/11 營收 YoY +11.6%（前5月平均 -1.9%），MoM +7.7%",
+     "metrics": {
+      "yoy": 0.1162,
+      "prev_avg": -0.0194,
+      "mom": 0.0766,
+      "turned": true
+     }
+    },
+    "valuation": {
+     "score": 0.4543042766351099,
+     "detail": "股價位於 3 年區間 35%；PBR 1.23（4 年百分位 29%）；PER 34.8",
+     "metrics": {
+      "price_pos": 0.3485,
+      "pbr": 1.23,
+      "pbr_pct": 0.2856,
+      "per": 34.81
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.27335714285714563,
+     "detail": "近 8 週千張大戶 83.02% → 83.31%（+0.29 個百分點，57% 週上升）；股東人數 +1.9%",
+     "metrics": {
+      "d_pct": 0.29,
+      "up_ratio": 0.5714,
+      "d_holders": 0.019
+     }
+    },
+    "insider": {
+     "score": 0.14488822805839963,
+     "detail": "董監持股月變動 +0.13%，近3個月 +0.34%",
+     "metrics": {
+      "chg": 0.0013,
+      "chg3": 0.0034
+     }
+    },
+    "media": {
+     "score": 0.6201298701298701,
+     "detail": "近90日新聞約 4 則；PTT 股板近90日 6 篇",
+     "metrics": {
+      "news": 4.0,
+      "ptt": 6.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E6%9D%B1%E5%92%8C%201414&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E6%9D%B1%E5%92%8C",
+    "dcard": "https://www.dcard.tw/search?query=%E6%9D%B1%E5%92%8C&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E6%9D%B1%E5%92%8C",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1414"
+   }
+  },
+  {
+   "code": "1558",
+   "name": "伸興",
+   "market": "twse",
+   "industry": "電機機械",
+   "group": "電機機械",
+   "score": 52.7,
+   "coverage": 1.0,
+   "close": 102.0,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [
+    "題材未被發現"
+   ],
+   "signals": {
+    "base": {
+     "score": 0.8102527387179178,
+     "detail": "約 50 週箱型整理，區間 84.81–117.00（振幅 38%），現價位於箱內 53%",
+     "metrics": {
+      "days": 250.0,
+      "range": 0.3795,
+      "box_high": 117.0,
+      "box_low": 84.8137,
+      "pos": 0.534,
+      "prior_drop": -0.1004
+     }
+    },
+    "volume_dry": {
+     "score": 0.865160545947063,
+     "detail": "20日均量為年均量的 52%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.5156,
+      "choke": true,
+      "avg20_lots": 49.2858
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.0,
+     "detail": "5/10/20/60日均線差距 5.9%，近20日有 0 日差距 ≤ 4%；未成多頭排列；60日線下彎",
+     "metrics": {
+      "spread": 0.0591,
+      "full_bull": false,
+      "days_tight": 0.0,
+      "ma_long_slope": -0.0128
+     }
+    },
+    "margin": {
+     "score": 0.7768240343347639,
+     "detail": "融資餘額 82 張，60日 -71%",
+     "metrics": {
+      "balance": 82.0,
+      "chg60": -0.7143,
+      "near_low": false
+     }
+    },
+    "smart_money": {
+     "score": 0.3315994597269167,
+     "detail": "法人近20日淨買 -7 張（占量 -0.7%，40% 天買超）；60日資金流 CMF +0.10",
+     "metrics": {
+      "cmf": 0.1001,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.5409090909090909,
+     "detail": "過去兩年有 45% 月份營收年減；一年前的近12月營收較前一年 -1%",
+     "metrics": {
+      "neg_ratio": 0.4545,
+      "ttm_drop": -0.0119,
+      "loss": false
+     }
+    },
+    "yoy_turn": {
+     "score": 0.5,
+     "detail": "2026/11 營收 YoY +49.4%（前5月平均 +22.0%），MoM +12.4%",
+     "metrics": {
+      "yoy": 0.494,
+      "prev_avg": 0.2203,
+      "mom": 0.1238,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.4897390946502058,
+     "detail": "股價位於 3 年區間 60%；PBR 1.21（4 年百分位 20%）；PER 11.3",
+     "metrics": {
+      "price_pos": 0.6012,
+      "pbr": 1.21,
+      "pbr_pct": 0.2008,
+      "per": 11.28
+     }
+    },
+    "theme": {
+     "score": 0.4,
+     "detail": "產業別落在題材範圍：綠能/儲能（未經人工確認）",
+     "metrics": {
+      "themes": [
+       "綠能/儲能"
+      ]
+     }
+    },
+    "big_holder": {
+     "score": 0.6642857142857143,
+     "detail": "近 8 週千張大戶 18.09% → 23.16%（+5.07 個百分點，86% 週上升）；股東人數 +5.7%",
+     "metrics": {
+      "d_pct": 5.07,
+      "up_ratio": 0.8571,
+      "d_holders": 0.0566
+     }
+    },
+    "insider": {
+     "score": 0.0,
+     "detail": "董監持股月變動 -1.13%，近3個月 -1.54%",
+     "metrics": {
+      "chg": -0.0113,
+      "chg3": -0.0154
+     }
+    },
+    "media": {
+     "score": 0.8181818181818181,
+     "detail": "近90日新聞約 11 則；PTT 股板近90日 0 篇",
+     "metrics": {
+      "news": 11.0,
+      "ptt": 0.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E4%BC%B8%E8%88%88%201558&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E4%BC%B8%E8%88%88",
+    "dcard": "https://www.dcard.tw/search?query=%E4%BC%B8%E8%88%88&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E4%BC%B8%E8%88%88",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1558"
+   }
+  },
+  {
+   "code": "1737",
+   "name": "臺鹽",
+   "market": "twse",
+   "industry": "食品工業",
+   "group": "食品工業",
+   "score": 52.0,
+   "coverage": 1.0,
+   "close": 29.3,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [],
+   "signals": {
+    "base": {
+     "score": 0.9637930968712116,
+     "detail": "約 50 週箱型整理，區間 29.00–31.10（振幅 7%），現價位於箱內 14%",
+     "metrics": {
+      "days": 250.0,
+      "range": 0.0724,
+      "box_high": 31.1,
+      "box_low": 29.0,
+      "pos": 0.1429,
+      "prior_drop": 0.0543
+     }
+    },
+    "volume_dry": {
+     "score": 0.820550636426207,
+     "detail": "20日均量為年均量的 55%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.5538,
+      "choke": true,
+      "avg20_lots": 88.9866
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.3282636580378562,
+     "detail": "5/10/20/60日均線差距 1.6%，近20日有 20 日差距 ≤ 4%；未成多頭排列；60日線下彎",
+     "metrics": {
+      "spread": 0.0161,
+      "full_bull": false,
+      "days_tight": 20.0,
+      "ma_long_slope": -0.0051
+     }
+    },
+    "margin": {
+     "score": 0.7850533807829181,
+     "detail": "融資餘額 34 張，60日 -61%",
+     "metrics": {
+      "balance": 34.0,
+      "chg60": -0.6092,
+      "near_low": false
+     }
+    },
+    "smart_money": {
+     "score": 0.028571428571428577,
+     "detail": "法人近20日淨買 -260 張（占量 -14.6%，25% 天買超）；60日資金流 CMF -0.08",
+     "metrics": {
+      "cmf": -0.0785,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.4443181818181819,
+     "detail": "過去兩年有 41% 月份營收年減；一年前的近12月營收較前一年 +2%",
+     "metrics": {
+      "neg_ratio": 0.4091,
+      "ttm_drop": 0.0157,
+      "loss": false
+     }
+    },
+    "yoy_turn": {
+     "score": 0.1444798966133202,
+     "detail": "2026/11 營收 YoY -0.1%（前5月平均 -2.7%），MoM +2.3%",
+     "metrics": {
+      "yoy": -0.0005,
+      "prev_avg": -0.0272,
+      "mom": 0.0232,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.7270749051974125,
+     "detail": "股價位於 3 年區間 36%；PBR 0.87（4 年百分位 2%）；PER 15.6",
+     "metrics": {
+      "price_pos": 0.3625,
+      "pbr": 0.87,
+      "pbr_pct": 0.0156,
+      "per": 15.59
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.7,
+     "detail": "近 8 週千張大戶 58.39% → 59.53%（+1.14 個百分點，100% 週上升）；股東人數 +0.3%",
+     "metrics": {
+      "d_pct": 1.14,
+      "up_ratio": 1.0,
+      "d_holders": 0.0035
+     }
+    },
+    "insider": {
+     "score": 0.0,
+     "detail": "董監持股月變動 +0.00%，近3個月 +0.00%",
+     "metrics": {
+      "chg": 0.0,
+      "chg3": 0.0
+     }
+    },
+    "media": {
+     "score": 0.9545454545454546,
+     "detail": "近90日新聞約 5 則；PTT 股板近90日 1 篇",
+     "metrics": {
+      "news": 5.0,
+      "ptt": 1.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E8%87%BA%E9%B9%BD%201737&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E8%87%BA%E9%B9%BD",
+    "dcard": "https://www.dcard.tw/search?query=%E8%87%BA%E9%B9%BD&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E8%87%BA%E9%B9%BD",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1737"
    }
   },
   {
@@ -320,6 +1262,138 @@
    }
   },
   {
+   "code": "1210",
+   "name": "大成",
+   "market": "twse",
+   "industry": "食品工業",
+   "group": "食品工業",
+   "score": 50.3,
+   "coverage": 1.0,
+   "close": 52.4,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [],
+   "signals": {
+    "base": {
+     "score": 0.9166667200255612,
+     "detail": "約 50 週箱型整理，區間 47.66–55.60（振幅 17%），現價位於箱內 60%",
+     "metrics": {
+      "days": 250.0,
+      "range": 0.1667,
+      "box_high": 55.6043,
+      "box_low": 47.6609,
+      "pos": 0.5966,
+      "prior_drop": 0.0737
+     }
+    },
+    "volume_dry": {
+     "score": 0.8794425207424406,
+     "detail": "20日均量為年均量的 50%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.5033,
+      "choke": true,
+      "avg20_lots": 1075.039
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.5869393259677635,
+     "detail": "5/10/20/60日均線差距 1.9%，近20日有 20 日差距 ≤ 4%；偏多（中期>長期）；60日線上揚",
+     "metrics": {
+      "spread": 0.0191,
+      "full_bull": false,
+      "days_tight": 20.0,
+      "ma_long_slope": 0.0011
+     }
+    },
+    "margin": {
+     "score": 0.19389312977099235,
+     "detail": "融資餘額 611 張，60日 +19%",
+     "metrics": {
+      "balance": 611.0,
+      "chg60": 0.1864,
+      "near_low": false
+     }
+    },
+    "smart_money": {
+     "score": 0.6307227936894194,
+     "detail": "法人近20日淨買 +4,812 張（占量 +22.4%，70% 天買超）；60日資金流 CMF +0.04",
+     "metrics": {
+      "cmf": 0.0448,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.4443181818181819,
+     "detail": "過去兩年有 41% 月份營收年減；一年前的近12月營收較前一年 -1%",
+     "metrics": {
+      "neg_ratio": 0.4091,
+      "ttm_drop": -0.015,
+      "loss": false
+     }
+    },
+    "yoy_turn": {
+     "score": 0.5,
+     "detail": "2026/11 營收 YoY +12.1%（前5月平均 +15.0%），MoM +2.8%",
+     "metrics": {
+      "yoy": 0.121,
+      "prev_avg": 0.1497,
+      "mom": 0.0276,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.5831698790000795,
+     "detail": "股價位於 3 年區間 49%；PBR 1.63（4 年百分位 2%）；PER 12.4",
+     "metrics": {
+      "price_pos": 0.4874,
+      "pbr": 1.63,
+      "pbr_pct": 0.0222,
+      "per": 12.39
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.2451213915618078,
+     "detail": "近 8 週千張大戶 61.37% → 61.39%（+0.02 個百分點，57% 週上升）；股東人數 -1.6%",
+     "metrics": {
+      "d_pct": 0.02,
+      "up_ratio": 0.5714,
+      "d_holders": -0.0155
+     }
+    },
+    "insider": {
+     "score": 0.0,
+     "detail": "董監持股月變動 +0.00%，近3個月 +0.00%",
+     "metrics": {
+      "chg": 0.0,
+      "chg3": 0.0
+     }
+    },
+    "media": {
+     "score": 0.4935064935064935,
+     "detail": "近90日新聞約 19 則；PTT 股板近90日 3 篇",
+     "metrics": {
+      "news": 19.0,
+      "ptt": 3.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E5%A4%A7%E6%88%90%201210&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E5%A4%A7%E6%88%90",
+    "dcard": "https://www.dcard.tw/search?query=%E5%A4%A7%E6%88%90&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E5%A4%A7%E6%88%90",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1210"
+   }
+  },
+  {
    "code": "1110",
    "name": "東泥",
    "market": "twse",
@@ -405,7 +1479,7 @@
      }
     },
     "valuation": {
-     "score": 0.8212456756880948,
+     "score": 0.8212456921605998,
      "detail": "股價位於 3 年區間 11%；PBR 0.87（4 年百分位 5%）；PER 26.1",
      "metrics": {
       "price_pos": 0.1138,
@@ -451,6 +1525,670 @@
     "dcard": "https://www.dcard.tw/search?query=%E6%9D%B1%E6%B3%A5&forum=stock",
     "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E6%9D%B1%E6%B3%A5",
     "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1110"
+   }
+  },
+  {
+   "code": "1752",
+   "name": "南光",
+   "market": "twse",
+   "industry": "化學生技醫療、生技醫療業",
+   "group": "化學生技醫療",
+   "score": 50.0,
+   "coverage": 1.0,
+   "close": 28.2,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [
+    "營收轉正"
+   ],
+   "signals": {
+    "base": {
+     "score": 0.6974955439644241,
+     "detail": "約 32 週箱型整理，區間 27.95–33.25（振幅 19%），現價位於箱內 5%；整理前高點比箱頂高 11439%，屬跌深後打底",
+     "metrics": {
+      "days": 160.0,
+      "range": 0.1896,
+      "box_high": 33.25,
+      "box_low": 27.95,
+      "pos": 0.0472,
+      "prior_drop": 114.3902
+     }
+    },
+    "volume_dry": {
+     "score": 0.9372160783699073,
+     "detail": "20日均量為年均量的 45%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.4538,
+      "choke": true,
+      "avg20_lots": 30.309
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.0,
+     "detail": "5/10/20/60日均線差距 5.9%，近20日有 0 日差距 ≤ 4%；未成多頭排列；60日線下彎",
+     "metrics": {
+      "spread": 0.0594,
+      "full_bull": false,
+      "days_tight": 0.0,
+      "ma_long_slope": -0.0171
+     }
+    },
+    "margin": {
+     "score": 0.235752688172043,
+     "detail": "融資餘額 308 張，60日 -1%",
+     "metrics": {
+      "balance": 308.0,
+      "chg60": -0.0065,
+      "near_low": false
+     }
+    },
+    "smart_money": {
+     "score": 0.17005298983071301,
+     "detail": "法人近20日淨買 +2 張（占量 +0.3%，65% 天買超）；60日資金流 CMF -0.26",
+     "metrics": {
+      "cmf": -0.2645,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.734090909090909,
+     "detail": "過去兩年有 55% 月份營收年減；一年前的近12月營收較前一年 +2%",
+     "metrics": {
+      "neg_ratio": 0.5455,
+      "ttm_drop": 0.0194,
+      "loss": false
+     }
+    },
+    "yoy_turn": {
+     "score": 1.0,
+     "detail": "2026/11 營收 YoY +11.8%（前5月平均 -4.0%），MoM -14.9%",
+     "metrics": {
+      "yoy": 0.1176,
+      "prev_avg": -0.0401,
+      "mom": -0.1494,
+      "turned": true
+     }
+    },
+    "valuation": {
+     "score": 0.9114,
+     "detail": "股價位於 3 年區間 0%；PBR 1.17（4 年百分位 1%）；PER 15.2",
+     "metrics": {
+      "price_pos": 0.0001,
+      "pbr": 1.17,
+      "pbr_pct": 0.0082,
+      "per": 15.16
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.33669719544259097,
+     "detail": "近 8 週千張大戶 58.34% → 58.41%（+0.07 個百分點，71% 週上升）；股東人數 -2.1%",
+     "metrics": {
+      "d_pct": 0.07,
+      "up_ratio": 0.7143,
+      "d_holders": -0.0211
+     }
+    },
+    "insider": {
+     "score": 0.0,
+     "detail": "董監持股月變動 +0.00%，近3個月 -52.82%",
+     "metrics": {
+      "chg": 0.0,
+      "chg3": -0.5282
+     }
+    },
+    "media": {
+     "score": 0.9090909090909092,
+     "detail": "近90日新聞約 7 則；PTT 股板近90日 1 篇",
+     "metrics": {
+      "news": 7.0,
+      "ptt": 1.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E5%8D%97%E5%85%89%201752&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E5%8D%97%E5%85%89",
+    "dcard": "https://www.dcard.tw/search?query=%E5%8D%97%E5%85%89&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E5%8D%97%E5%85%89",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1752"
+   }
+  },
+  {
+   "code": "1321",
+   "name": "大洋",
+   "market": "twse",
+   "industry": "塑膠工業",
+   "group": "塑膠工業",
+   "score": 49.4,
+   "coverage": 1.0,
+   "close": 34.1,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [],
+   "signals": {
+    "base": {
+     "score": 0.8646748584103748,
+     "detail": "約 50 週箱型整理，區間 28.45–36.15（振幅 27%），現價位於箱內 73%",
+     "metrics": {
+      "days": 250.0,
+      "range": 0.2707,
+      "box_high": 36.15,
+      "box_low": 28.45,
+      "pos": 0.7338,
+      "prior_drop": 0.1967
+     }
+    },
+    "volume_dry": {
+     "score": 0.3,
+     "detail": "20日均量為年均量的 104%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 1.0441,
+      "choke": true,
+      "avg20_lots": 192.4943
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.39455667636375324,
+     "detail": "5/10/20/60日均線差距 2.2%，近20日有 12 日差距 ≤ 4%；未成多頭排列；60日線上揚",
+     "metrics": {
+      "spread": 0.0222,
+      "full_bull": false,
+      "days_tight": 12.0,
+      "ma_long_slope": 0.0022
+     }
+    },
+    "margin": {
+     "score": 1.0,
+     "detail": "融資餘額 4,452 張，60日 -38%；處於近120日低點",
+     "metrics": {
+      "balance": 4452.0,
+      "chg60": -0.3765,
+      "near_low": true
+     }
+    },
+    "smart_money": {
+     "score": 0.38008439312806147,
+     "detail": "法人近20日淨買 +72 張（占量 +1.9%，55% 天買超）；60日資金流 CMF +0.04",
+     "metrics": {
+      "cmf": 0.0442,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.85,
+     "detail": "過去兩年有 59% 月份營收年減；一年前的近12月營收較前一年 -22%",
+     "metrics": {
+      "neg_ratio": 0.5909,
+      "ttm_drop": -0.2158,
+      "loss": false
+     }
+    },
+    "yoy_turn": {
+     "score": 0.4,
+     "detail": "2026/11 營收 YoY +15.1%（前5月平均 +9.6%），MoM -1.4%",
+     "metrics": {
+      "yoy": 0.151,
+      "prev_avg": 0.0956,
+      "mom": -0.0144,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.3252253568074721,
+     "detail": "股價位於 3 年區間 38%；PBR 1.27（4 年百分位 46%）；PER 568.3",
+     "metrics": {
+      "price_pos": 0.3815,
+      "pbr": 1.27,
+      "pbr_pct": 0.4617,
+      "per": 568.33
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.29395498321902785,
+     "detail": "近 8 週千張大戶 53.55% → 53.66%（+0.11 個百分點，71% 週上升）；股東人數 -1.1%",
+     "metrics": {
+      "d_pct": 0.11,
+      "up_ratio": 0.7143,
+      "d_holders": -0.011
+     }
+    },
+    "insider": {
+     "score": 0.0,
+     "detail": "董監持股月變動 +0.00%，近3個月 -0.28%",
+     "metrics": {
+      "chg": 0.0,
+      "chg3": -0.0028
+     }
+    },
+    "media": {
+     "score": 0.8636363636363636,
+     "detail": "近90日新聞約 9 則；PTT 股板近90日 1 篇",
+     "metrics": {
+      "news": 9.0,
+      "ptt": 1.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E5%A4%A7%E6%B4%8B%201321&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E5%A4%A7%E6%B4%8B",
+    "dcard": "https://www.dcard.tw/search?query=%E5%A4%A7%E6%B4%8B&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E5%A4%A7%E6%B4%8B",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1321"
+   }
+  },
+  {
+   "code": "1463",
+   "name": "強盛新",
+   "market": "twse",
+   "industry": "紡織纖維",
+   "group": "紡織纖維",
+   "score": 49.3,
+   "coverage": 1.0,
+   "close": 17.35,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [],
+   "signals": {
+    "base": {
+     "score": 0.8734845261615723,
+     "detail": "約 50 週箱型整理，區間 15.65–19.61（振幅 25%），現價位於箱內 43%；整理前高點比箱頂高 42%，屬跌深後打底",
+     "metrics": {
+      "days": 250.0,
+      "range": 0.253,
+      "box_high": 19.6099,
+      "box_low": 15.65,
+      "pos": 0.4293,
+      "prior_drop": 0.4226
+     }
+    },
+    "volume_dry": {
+     "score": 0.6973276627260405,
+     "detail": "20日均量為年均量的 66%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.6594,
+      "choke": true,
+      "avg20_lots": 53.7885
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.09034581631606342,
+     "detail": "5/10/20/60日均線差距 3.3%，近20日有 14 日差距 ≤ 4%；未成多頭排列；60日線下彎",
+     "metrics": {
+      "spread": 0.0334,
+      "full_bull": false,
+      "days_tight": 14.0,
+      "ma_long_slope": -0.0037
+     }
+    },
+    "margin": {
+     "score": 0.0011029411764705843,
+     "detail": "融資餘額 587 張，60日 +38%",
+     "metrics": {
+      "balance": 587.0,
+      "chg60": 0.3779,
+      "near_low": false
+     }
+    },
+    "smart_money": {
+     "score": 0.7526512392994396,
+     "detail": "法人近20日淨買 +127 張（占量 +11.9%，55% 天買超）；60日資金流 CMF +0.10",
+     "metrics": {
+      "cmf": 0.0994,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.9806818181818183,
+     "detail": "過去兩年有 59% 月份營收年減；一年前的近12月營收較前一年 +309%；目前本益比為負/不適用（虧損中）",
+     "metrics": {
+      "neg_ratio": 0.5909,
+      "ttm_drop": 3.0892,
+      "loss": true
+     }
+    },
+    "yoy_turn": {
+     "score": 0.0,
+     "detail": "2026/11 營收 YoY -10.1%（前5月平均 -6.7%），MoM -2.0%",
+     "metrics": {
+      "yoy": -0.1015,
+      "prev_avg": -0.0667,
+      "mom": -0.02,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.6067987283770184,
+     "detail": "股價位於 3 年區間 18%；PBR 1.16（4 年百分位 49%）；PER 不適用（虧損）",
+     "metrics": {
+      "price_pos": 0.1766,
+      "pbr": 1.16,
+      "pbr_pct": 0.4881,
+      "per": 0.0
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.26857142857142985,
+     "detail": "近 8 週千張大戶 74.69% → 74.89%（+0.20 個百分點，71% 週上升）；股東人數 +0.1%",
+     "metrics": {
+      "d_pct": 0.2,
+      "up_ratio": 0.7143,
+      "d_holders": 0.0008
+     }
+    },
+    "insider": {
+     "score": 1.0,
+     "detail": "董監持股月變動 +1.68%，近3個月 +3.41%",
+     "metrics": {
+      "chg": 0.0168,
+      "chg3": 0.0341
+     }
+    },
+    "media": {
+     "score": 0.9318181818181819,
+     "detail": "近90日新聞約 6 則；PTT 股板近90日 0 篇",
+     "metrics": {
+      "news": 6.0,
+      "ptt": 0.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E5%BC%B7%E7%9B%9B%E6%96%B0%201463&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E5%BC%B7%E7%9B%9B%E6%96%B0",
+    "dcard": "https://www.dcard.tw/search?query=%E5%BC%B7%E7%9B%9B%E6%96%B0&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E5%BC%B7%E7%9B%9B%E6%96%B0",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1463"
+   }
+  },
+  {
+   "code": "1517",
+   "name": "利奇",
+   "market": "twse",
+   "industry": "電機機械",
+   "group": "電機機械",
+   "score": 48.3,
+   "coverage": 1.0,
+   "close": 10.1,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [
+    "題材未被發現"
+   ],
+   "signals": {
+    "base": {
+     "score": 0.7503083869844669,
+     "detail": "約 44 週箱型整理，區間 9.01–12.26（振幅 36%），現價位於箱內 34%；整理前高點比箱頂高 41%，屬跌深後打底",
+     "metrics": {
+      "days": 220.0,
+      "range": 0.3609,
+      "box_high": 12.2619,
+      "box_low": 9.01,
+      "pos": 0.3352,
+      "prior_drop": 0.4062
+     }
+    },
+    "volume_dry": {
+     "score": 0.9870489461218928,
+     "detail": "20日均量為年均量的 41%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.4111,
+      "choke": true,
+      "avg20_lots": 182.8263
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.23688136872654697,
+     "detail": "5/10/20/60日均線差距 2.3%，近20日有 11 日差距 ≤ 4%；未成多頭排列；60日線下彎",
+     "metrics": {
+      "spread": 0.0228,
+      "full_bull": false,
+      "days_tight": 11.0,
+      "ma_long_slope": -0.0062
+     }
+    },
+    "margin": {
+     "score": 0.07687687687687687,
+     "detail": "融資餘額 2,329 張，60日 +38%",
+     "metrics": {
+      "balance": 2329.0,
+      "chg60": 0.3806,
+      "near_low": false
+     }
+    },
+    "smart_money": {
+     "score": 0.051428571428571435,
+     "detail": "法人近20日淨買 -62 張（占量 -1.7%，45% 天買超）；60日資金流 CMF -0.22",
+     "metrics": {
+      "cmf": -0.2171,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.6909090909090909,
+     "detail": "過去兩年有 45% 月份營收年減；一年前的近12月營收較前一年 +4%；目前本益比為負/不適用（虧損中）",
+     "metrics": {
+      "neg_ratio": 0.4545,
+      "ttm_drop": 0.0391,
+      "loss": true
+     }
+    },
+    "yoy_turn": {
+     "score": 0.4,
+     "detail": "2026/11 營收 YoY +33.8%（前5月平均 +19.2%），MoM -0.4%",
+     "metrics": {
+      "yoy": 0.3378,
+      "prev_avg": 0.1923,
+      "mom": -0.0041,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.9598171029734185,
+     "detail": "股價位於 3 年區間 13%；PBR 0.67（4 年百分位 11%）；PER 不適用（虧損）",
+     "metrics": {
+      "price_pos": 0.1324,
+      "pbr": 0.67,
+      "pbr_pct": 0.1111,
+      "per": 0.0
+     }
+    },
+    "theme": {
+     "score": 0.4,
+     "detail": "產業別落在題材範圍：綠能/儲能（未經人工確認）",
+     "metrics": {
+      "themes": [
+       "綠能/儲能"
+      ]
+     }
+    },
+    "big_holder": {
+     "score": 0.3142686237089216,
+     "detail": "近 8 週千張大戶 44.21% → 44.42%（+0.21 個百分點，86% 週上升）；股東人數 -0.1%",
+     "metrics": {
+      "d_pct": 0.21,
+      "up_ratio": 0.8571,
+      "d_holders": -0.0009
+     }
+    },
+    "insider": {
+     "score": 0.25297027926979077,
+     "detail": "董監持股月變動 +0.20%，近3個月 +0.65%",
+     "metrics": {
+      "chg": 0.002,
+      "chg3": 0.0065
+     }
+    },
+    "media": {
+     "score": 0.8636363636363636,
+     "detail": "近90日新聞約 9 則；PTT 股板近90日 0 篇",
+     "metrics": {
+      "news": 9.0,
+      "ptt": 0.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E5%88%A9%E5%A5%87%201517&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E5%88%A9%E5%A5%87",
+    "dcard": "https://www.dcard.tw/search?query=%E5%88%A9%E5%A5%87&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E5%88%A9%E5%A5%87",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1517"
+   }
+  },
+  {
+   "code": "1468",
+   "name": "昶和",
+   "market": "twse",
+   "industry": "紡織纖維",
+   "group": "紡織纖維",
+   "score": 48.2,
+   "coverage": 0.92,
+   "close": 13.3,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [],
+   "signals": {
+    "base": {
+     "score": 0.8556034776883791,
+     "detail": "約 50 週箱型整理，區間 11.60–14.95（振幅 29%），現價位於箱內 51%",
+     "metrics": {
+      "days": 250.0,
+      "range": 0.2888,
+      "box_high": 14.95,
+      "box_low": 11.6,
+      "pos": 0.5075,
+      "prior_drop": 0.0368
+     }
+    },
+    "volume_dry": {
+     "score": 0.51940274548614,
+     "detail": "20日均量為年均量的 81%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.8119,
+      "choke": true,
+      "avg20_lots": 43.8567
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.5294172529552723,
+     "detail": "5/10/20/60日均線差距 1.2%，近20日有 20 日差距 ≤ 4%；未成多頭排列；60日線上揚",
+     "metrics": {
+      "spread": 0.0124,
+      "full_bull": false,
+      "days_tight": 20.0,
+      "ma_long_slope": 0.0042
+     }
+    },
+    "margin": {
+     "score": null,
+     "detail": "融資餘額過小，不具參考性",
+     "metrics": {}
+    },
+    "smart_money": {
+     "score": 0.48,
+     "detail": "法人近20日淨買 -8 張（占量 -1.0%，45% 天買超）；60日資金流 CMF +0.59",
+     "metrics": {
+      "cmf": 0.5936,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.85,
+     "detail": "過去兩年有 86% 月份營收年減；一年前的近12月營收較前一年 -24%",
+     "metrics": {
+      "neg_ratio": 0.8636,
+      "ttm_drop": -0.2351,
+      "loss": false
+     }
+    },
+    "yoy_turn": {
+     "score": 0.3418297247914057,
+     "detail": "2026/11 營收 YoY -29.8%（前5月平均 -44.3%），MoM +41.2%",
+     "metrics": {
+      "yoy": -0.298,
+      "prev_avg": -0.4431,
+      "mom": 0.4122,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.4696229103893792,
+     "detail": "股價位於 3 年區間 48%；PBR 1.46（4 年百分位 17%）；PER 22.5",
+     "metrics": {
+      "price_pos": 0.4762,
+      "pbr": 1.46,
+      "pbr_pct": 0.1679,
+      "per": 22.54
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.045662100456621335,
+     "detail": "近 8 週千張大戶 97.04% → 97.04%（+0.00 個百分點，0% 週上升）；股東人數 -0.8%",
+     "metrics": {
+      "d_pct": 0.0,
+      "up_ratio": 0.0,
+      "d_holders": -0.0076
+     }
+    },
+    "insider": {
+     "score": 0.10827312024509705,
+     "detail": "董監持股月變動 +0.00%，近3個月 +0.54%",
+     "metrics": {
+      "chg": 0.0,
+      "chg3": 0.0054
+     }
+    },
+    "media": {
+     "score": 0.9772727272727273,
+     "detail": "近90日新聞約 4 則；PTT 股板近90日 0 篇",
+     "metrics": {
+      "news": 4.0,
+      "ptt": 0.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E6%98%B6%E5%92%8C%201468&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E6%98%B6%E5%92%8C",
+    "dcard": "https://www.dcard.tw/search?query=%E6%98%B6%E5%92%8C&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E6%98%B6%E5%92%8C",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1468"
    }
   },
   {
@@ -669,7 +2407,7 @@
      }
     },
     "valuation": {
-     "score": 0.7802374002097986,
+     "score": 0.7802373564963033,
      "detail": "股價位於 3 年區間 29%；PBR 1.15（4 年百分位 5%）；PER 13.0",
      "metrics": {
       "price_pos": 0.2936,
@@ -715,6 +2453,534 @@
     "dcard": "https://www.dcard.tw/search?query=%E8%81%AF%E8%8F%AF&forum=stock",
     "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E8%81%AF%E8%8F%AF",
     "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1229"
+   }
+  },
+  {
+   "code": "1713",
+   "name": "國化",
+   "market": "twse",
+   "industry": "化學工業、化學生技醫療",
+   "group": "化學工業",
+   "score": 46.5,
+   "coverage": 1.0,
+   "close": 39.3,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [],
+   "signals": {
+    "base": {
+     "score": 0.8220338600102756,
+     "detail": "約 50 週箱型整理，區間 36.30–49.22（振幅 36%），現價位於箱內 23%",
+     "metrics": {
+      "days": 250.0,
+      "range": 0.3559,
+      "box_high": 49.2203,
+      "box_low": 36.3,
+      "pos": 0.2322,
+      "prior_drop": 0.0133
+     }
+    },
+    "volume_dry": {
+     "score": 1.0,
+     "detail": "20日均量為年均量的 20%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.1996,
+      "choke": true,
+      "avg20_lots": 66.0639
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.0,
+     "detail": "5/10/20/60日均線差距 4.7%，近20日有 0 日差距 ≤ 4%；未成多頭排列；60日線下彎",
+     "metrics": {
+      "spread": 0.0466,
+      "full_bull": false,
+      "days_tight": 0.0,
+      "ma_long_slope": -0.0068
+     }
+    },
+    "margin": {
+     "score": 0.32587915340114215,
+     "detail": "融資餘額 2,456 張，60日 -3%",
+     "metrics": {
+      "balance": 2456.0,
+      "chg60": -0.0304,
+      "near_low": false
+     }
+    },
+    "smart_money": {
+     "score": 0.5257142857142858,
+     "detail": "法人近20日淨買 +151 張（占量 +11.4%，80% 天買超）；60日資金流 CMF -0.06",
+     "metrics": {
+      "cmf": -0.0628,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.85,
+     "detail": "過去兩年有 64% 月份營收年減；一年前的近12月營收較前一年 -11%",
+     "metrics": {
+      "neg_ratio": 0.6364,
+      "ttm_drop": -0.1124,
+      "loss": false
+     }
+    },
+    "yoy_turn": {
+     "score": 0.5,
+     "detail": "2026/11 營收 YoY +27.9%（前5月平均 +5.9%），MoM +2.8%",
+     "metrics": {
+      "yoy": 0.2794,
+      "prev_avg": 0.0589,
+      "mom": 0.0279,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.575277041778345,
+     "detail": "股價位於 3 年區間 47%；PBR 1.54（4 年百分位 20%）；PER 8.3",
+     "metrics": {
+      "price_pos": 0.4684,
+      "pbr": 1.54,
+      "pbr_pct": 0.2,
+      "per": 8.27
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.013602532295320602,
+     "detail": "近 8 週千張大戶 67.71% → 67.66%（-0.05 個百分點，14% 週上升）；股東人數 -0.2%",
+     "metrics": {
+      "d_pct": -0.05,
+      "up_ratio": 0.1429,
+      "d_holders": -0.0023
+     }
+    },
+    "insider": {
+     "score": 0.04622828938352086,
+     "detail": "董監持股月變動 +0.00%，近3個月 +0.23%",
+     "metrics": {
+      "chg": 0.0,
+      "chg3": 0.0023
+     }
+    },
+    "media": {
+     "score": 0.9318181818181819,
+     "detail": "近90日新聞約 6 則；PTT 股板近90日 1 篇",
+     "metrics": {
+      "news": 6.0,
+      "ptt": 1.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E5%9C%8B%E5%8C%96%201713&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E5%9C%8B%E5%8C%96",
+    "dcard": "https://www.dcard.tw/search?query=%E5%9C%8B%E5%8C%96&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E5%9C%8B%E5%8C%96",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1713"
+   }
+  },
+  {
+   "code": "1339",
+   "name": "昭輝",
+   "market": "twse",
+   "industry": "汽車工業",
+   "group": "汽車工業",
+   "score": 46.2,
+   "coverage": 1.0,
+   "close": 38.55,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [],
+   "signals": {
+    "base": {
+     "score": 0.8940881333803148,
+     "detail": "約 50 週箱型整理，區間 36.30–43.99（振幅 21%），現價位於箱內 29%；整理前高點比箱頂高 58%，屬跌深後打底",
+     "metrics": {
+      "days": 250.0,
+      "range": 0.2118,
+      "box_high": 43.9892,
+      "box_low": 36.3,
+      "pos": 0.2926,
+      "prior_drop": 0.5776
+     }
+    },
+    "volume_dry": {
+     "score": 1.0,
+     "detail": "20日均量為年均量的 36%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.355,
+      "choke": true,
+      "avg20_lots": 35.6044
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.0,
+     "detail": "5/10/20/60日均線差距 5.9%，近20日有 0 日差距 ≤ 4%；未成多頭排列；60日線下彎",
+     "metrics": {
+      "spread": 0.0586,
+      "full_bull": false,
+      "days_tight": 0.0,
+      "ma_long_slope": -0.0218
+     }
+    },
+    "margin": {
+     "score": 0.02022471910112361,
+     "detail": "融資餘額 1,011 張，60日 +0%",
+     "metrics": {
+      "balance": 1011.0,
+      "chg60": 0.0,
+      "near_low": false
+     }
+    },
+    "smart_money": {
+     "score": 0.04,
+     "detail": "法人近20日淨買 -57 張（占量 -8.0%，35% 天買超）；60日資金流 CMF -0.03",
+     "metrics": {
+      "cmf": -0.033,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.85,
+     "detail": "過去兩年有 68% 月份營收年減；一年前的近12月營收較前一年 -10%",
+     "metrics": {
+      "neg_ratio": 0.6818,
+      "ttm_drop": -0.1023,
+      "loss": false
+     }
+    },
+    "yoy_turn": {
+     "score": 0.5,
+     "detail": "2026/11 營收 YoY +20.3%（前5月平均 +4.9%），MoM +25.8%",
+     "metrics": {
+      "yoy": 0.2034,
+      "prev_avg": 0.0494,
+      "mom": 0.258,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 1.0,
+     "detail": "股價位於 3 年區間 7%；PBR 0.69（4 年百分位 2%）；PER 7.1",
+     "metrics": {
+      "price_pos": 0.068,
+      "pbr": 0.69,
+      "pbr_pct": 0.0206,
+      "per": 7.07
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.023064250411861664,
+     "detail": "近 8 週千張大戶 72.49% → 72.34%（-0.15 個百分點，43% 週上升）；股東人數 -0.4%",
+     "metrics": {
+      "d_pct": -0.15,
+      "up_ratio": 0.4286,
+      "d_holders": -0.0038
+     }
+    },
+    "insider": {
+     "score": 0.5041082700192101,
+     "detail": "董監持股月變動 +0.42%，近3個月 +1.26%",
+     "metrics": {
+      "chg": 0.0042,
+      "chg3": 0.0126
+     }
+    },
+    "media": {
+     "score": 0.9772727272727273,
+     "detail": "近90日新聞約 4 則；PTT 股板近90日 0 篇",
+     "metrics": {
+      "news": 4.0,
+      "ptt": 0.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E6%98%AD%E8%BC%9D%201339&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E6%98%AD%E8%BC%9D",
+    "dcard": "https://www.dcard.tw/search?query=%E6%98%AD%E8%BC%9D&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E6%98%AD%E8%BC%9D",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1339"
+   }
+  },
+  {
+   "code": "1603",
+   "name": "華電",
+   "market": "twse",
+   "industry": "電器電纜",
+   "group": "電器電纜",
+   "score": 45.5,
+   "coverage": 1.0,
+   "close": 30.5,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [],
+   "signals": {
+    "base": {
+     "score": 0.7372697506322619,
+     "detail": "約 42 週箱型整理，區間 27.05–36.27（振幅 34%），現價位於箱內 37%",
+     "metrics": {
+      "days": 210.0,
+      "range": 0.3408,
+      "box_high": 36.2699,
+      "box_low": 27.05,
+      "pos": 0.3742,
+      "prior_drop": 0.28
+     }
+    },
+    "volume_dry": {
+     "score": 0.8973073381267491,
+     "detail": "20日均量為年均量的 49%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.488,
+      "choke": true,
+      "avg20_lots": 184.715
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.1567622434897504,
+     "detail": "5/10/20/60日均線差距 4.0%，近20日有 4 日差距 ≤ 4%；未成多頭排列；60日線上揚",
+     "metrics": {
+      "spread": 0.0395,
+      "full_bull": false,
+      "days_tight": 4.0,
+      "ma_long_slope": 0.0014
+     }
+    },
+    "margin": {
+     "score": 0.29095178224810314,
+     "detail": "融資餘額 1,810 張，60日 -4%",
+     "metrics": {
+      "balance": 1810.0,
+      "chg60": -0.0418,
+      "near_low": false
+     }
+    },
+    "smart_money": {
+     "score": 0.4914285714285715,
+     "detail": "法人近20日淨買 +211 張（占量 +5.7%，65% 天買超）；60日資金流 CMF -0.09",
+     "metrics": {
+      "cmf": -0.0854,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.2511363636363636,
+     "detail": "過去兩年有 32% 月份營收年減；一年前的近12月營收較前一年 +20%",
+     "metrics": {
+      "neg_ratio": 0.3182,
+      "ttm_drop": 0.1965,
+      "loss": false
+     }
+    },
+    "yoy_turn": {
+     "score": 0.5,
+     "detail": "2026/11 營收 YoY +47.0%（前5月平均 +23.0%），MoM +12.7%",
+     "metrics": {
+      "yoy": 0.4701,
+      "prev_avg": 0.2296,
+      "mom": 0.1275,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.8294736159745257,
+     "detail": "股價位於 3 年區間 31%；PBR 0.57（4 年百分位 3%）；PER 9.9",
+     "metrics": {
+      "price_pos": 0.3132,
+      "pbr": 0.57,
+      "pbr_pct": 0.0272,
+      "per": 9.9
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.3342155706897085,
+     "detail": "近 8 週千張大戶 69.72% → 69.85%（+0.13 個百分點，71% 週上升）；股東人數 -1.6%",
+     "metrics": {
+      "d_pct": 0.13,
+      "up_ratio": 0.7143,
+      "d_holders": -0.0162
+     }
+    },
+    "insider": {
+     "score": 0.30265437320415867,
+     "detail": "董監持股月變動 +0.34%，近3個月 +0.49%",
+     "metrics": {
+      "chg": 0.0034,
+      "chg3": 0.0049
+     }
+    },
+    "media": {
+     "score": 0.5064935064935066,
+     "detail": "近90日新聞約 9 則；PTT 股板近90日 6 篇",
+     "metrics": {
+      "news": 9.0,
+      "ptt": 6.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E8%8F%AF%E9%9B%BB%201603&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E8%8F%AF%E9%9B%BB",
+    "dcard": "https://www.dcard.tw/search?query=%E8%8F%AF%E9%9B%BB&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E8%8F%AF%E9%9B%BB",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1603"
+   }
+  },
+  {
+   "code": "1712",
+   "name": "興農",
+   "market": "twse",
+   "industry": "化學工業、化學生技醫療",
+   "group": "化學工業",
+   "score": 44.9,
+   "coverage": 1.0,
+   "close": 39.65,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [],
+   "signals": {
+    "base": {
+     "score": 0.8176791352065316,
+     "detail": "約 42 週箱型整理，區間 38.05–44.90（振幅 18%），現價位於箱內 23%",
+     "metrics": {
+      "days": 210.0,
+      "range": 0.18,
+      "box_high": 44.9,
+      "box_low": 38.05,
+      "pos": 0.2336,
+      "prior_drop": -0.0163
+     }
+    },
+    "volume_dry": {
+     "score": 1.0,
+     "detail": "20日均量為年均量的 39%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.3892,
+      "choke": true,
+      "avg20_lots": 286.8756
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.4390290697879518,
+     "detail": "5/10/20/60日均線差距 0.8%，近20日有 20 日差距 ≤ 4%；未成多頭排列；60日線下彎",
+     "metrics": {
+      "spread": 0.0081,
+      "full_bull": false,
+      "days_tight": 20.0,
+      "ma_long_slope": -0.0017
+     }
+    },
+    "margin": {
+     "score": 0.3669461914744935,
+     "detail": "融資餘額 433 張，60日 -9%",
+     "metrics": {
+      "balance": 433.0,
+      "chg60": -0.0922,
+      "near_low": false
+     }
+    },
+    "smart_money": {
+     "score": 0.04,
+     "detail": "法人近20日淨買 -677 張（占量 -11.8%，35% 天買超）；60日資金流 CMF -0.20",
+     "metrics": {
+      "cmf": -0.1976,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.5409090909090909,
+     "detail": "過去兩年有 45% 月份營收年減；一年前的近12月營收較前一年 -2%",
+     "metrics": {
+      "neg_ratio": 0.4545,
+      "ttm_drop": -0.0224,
+      "loss": false
+     }
+    },
+    "yoy_turn": {
+     "score": 0.4,
+     "detail": "2026/11 營收 YoY +0.2%（前5月平均 +8.4%），MoM -10.3%",
+     "metrics": {
+      "yoy": 0.0024,
+      "prev_avg": 0.0839,
+      "mom": -0.1034,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.27568353909465015,
+     "detail": "股價位於 3 年區間 60%；PBR 1.97（4 年百分位 38%）；PER 15.1",
+     "metrics": {
+      "price_pos": 0.6,
+      "pbr": 1.97,
+      "pbr_pct": 0.3786,
+      "per": 15.13
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.0,
+     "detail": "近 8 週千張大戶 47.25% → 47.10%（-0.15 個百分點，43% 週上升）；股東人數 +0.3%",
+     "metrics": {
+      "d_pct": -0.15,
+      "up_ratio": 0.4286,
+      "d_holders": 0.0029
+     }
+    },
+    "insider": {
+     "score": 0.5623586719617046,
+     "detail": "董監持股月變動 +0.59%，近3個月 +1.06%",
+     "metrics": {
+      "chg": 0.0059,
+      "chg3": 0.0106
+     }
+    },
+    "media": {
+     "score": 0.7012987012987013,
+     "detail": "近90日新聞約 13 則；PTT 股板近90日 2 篇",
+     "metrics": {
+      "news": 13.0,
+      "ptt": 2.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E8%88%88%E8%BE%B2%201712&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E8%88%88%E8%BE%B2",
+    "dcard": "https://www.dcard.tw/search?query=%E8%88%88%E8%BE%B2&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E8%88%88%E8%BE%B2",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1712"
    }
   },
   {
@@ -850,6 +3116,402 @@
    }
   },
   {
+   "code": "1454",
+   "name": "台富",
+   "market": "twse",
+   "industry": "紡織纖維",
+   "group": "紡織纖維",
+   "score": 42.5,
+   "coverage": 1.0,
+   "close": 12.05,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [],
+   "signals": {
+    "base": {
+     "score": 0.7700466742882361,
+     "detail": "約 40 週箱型整理，區間 11.50–14.14（振幅 23%），現價位於箱內 21%；整理前高點比箱頂高 40%，屬跌深後打底",
+     "metrics": {
+      "days": 200.0,
+      "range": 0.2291,
+      "box_high": 14.1351,
+      "box_low": 11.5,
+      "pos": 0.2087,
+      "prior_drop": 0.4034
+     }
+    },
+    "volume_dry": {
+     "score": 0.8601045445739,
+     "detail": "20日均量為年均量的 52%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.5199,
+      "choke": true,
+      "avg20_lots": 41.3405
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.24761408365103219,
+     "detail": "5/10/20/60日均線差距 2.2%，近20日有 20 日差距 ≤ 4%；未成多頭排列；60日線下彎",
+     "metrics": {
+      "spread": 0.022,
+      "full_bull": false,
+      "days_tight": 20.0,
+      "ma_long_slope": -0.0076
+     }
+    },
+    "margin": {
+     "score": 0.029842931937172787,
+     "detail": "融資餘額 2,681 張，60日 +14%",
+     "metrics": {
+      "balance": 2681.0,
+      "chg60": 0.1423,
+      "near_low": false
+     }
+    },
+    "smart_money": {
+     "score": 0.48000000000000004,
+     "detail": "法人近20日淨買 +54 張（占量 +6.5%，60% 天買超）；60日資金流 CMF -0.06",
+     "metrics": {
+      "cmf": -0.0557,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 1.0,
+     "detail": "過去兩年有 73% 月份營收年減；一年前的近12月營收較前一年 -2%；目前本益比為負/不適用（虧損中）",
+     "metrics": {
+      "neg_ratio": 0.7273,
+      "ttm_drop": -0.0176,
+      "loss": true
+     }
+    },
+    "yoy_turn": {
+     "score": 0.11466980385507443,
+     "detail": "2026/11 營收 YoY -14.1%（前5月平均 -21.0%），MoM -11.5%",
+     "metrics": {
+      "yoy": -0.1414,
+      "prev_avg": -0.2102,
+      "mom": -0.1149,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.7138888888888889,
+     "detail": "股價位於 3 年區間 7%；PBR 1.16（4 年百分位 44%）；PER 不適用（虧損）",
+     "metrics": {
+      "price_pos": 0.066,
+      "pbr": 1.16,
+      "pbr_pct": 0.4444,
+      "per": 0.0
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.01396465197468899,
+     "detail": "近 8 週千張大戶 77.81% → 77.55%（-0.26 個百分點，43% 週上升）；股東人數 -0.2%",
+     "metrics": {
+      "d_pct": -0.26,
+      "up_ratio": 0.4286,
+      "d_holders": -0.0023
+     }
+    },
+    "insider": {
+     "score": 0.0,
+     "detail": "董監持股月變動 +0.00%，近3個月 -0.29%",
+     "metrics": {
+      "chg": 0.0,
+      "chg3": -0.0029
+     }
+    },
+    "media": {
+     "score": 0.9545454545454546,
+     "detail": "近90日新聞約 5 則；PTT 股板近90日 0 篇",
+     "metrics": {
+      "news": 5.0,
+      "ptt": 0.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E5%8F%B0%E5%AF%8C%201454&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E5%8F%B0%E5%AF%8C",
+    "dcard": "https://www.dcard.tw/search?query=%E5%8F%B0%E5%AF%8C&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E5%8F%B0%E5%AF%8C",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1454"
+   }
+  },
+  {
+   "code": "1402",
+   "name": "遠東新",
+   "market": "twse",
+   "industry": "紡織纖維",
+   "group": "紡織纖維",
+   "score": 40.6,
+   "coverage": 1.0,
+   "close": 26.55,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [],
+   "signals": {
+    "base": {
+     "score": 0.8212807564325482,
+     "detail": "約 50 週箱型整理，區間 22.36–30.35（振幅 36%），現價位於箱內 52%",
+     "metrics": {
+      "days": 250.0,
+      "range": 0.3574,
+      "box_high": 30.35,
+      "box_low": 22.3583,
+      "pos": 0.5245,
+      "prior_drop": 0.1646
+     }
+    },
+    "volume_dry": {
+     "score": 0.6743288930802562,
+     "detail": "20日均量為年均量的 68%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.6791,
+      "choke": true,
+      "avg20_lots": 12628.2216
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.0,
+     "detail": "5/10/20/60日均線差距 5.8%，近20日有 0 日差距 ≤ 4%；未成多頭排列；60日線下彎",
+     "metrics": {
+      "spread": 0.0578,
+      "full_bull": false,
+      "days_tight": 0.0,
+      "ma_long_slope": -0.0137
+     }
+    },
+    "margin": {
+     "score": 0.9387537345283825,
+     "detail": "融資餘額 5,754 張，60日 -26%；處於近120日低點",
+     "metrics": {
+      "balance": 5754.0,
+      "chg60": -0.2633,
+      "near_low": true
+     }
+    },
+    "smart_money": {
+     "score": 0.04,
+     "detail": "法人近20日淨買 -17,371 張（占量 -6.9%，35% 天買超）；60日資金流 CMF -0.07",
+     "metrics": {
+      "cmf": -0.0741,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.85,
+     "detail": "過去兩年有 64% 月份營收年減；一年前的近12月營收較前一年 -5%",
+     "metrics": {
+      "neg_ratio": 0.6364,
+      "ttm_drop": -0.0528,
+      "loss": false
+     }
+    },
+    "yoy_turn": {
+     "score": 0.4,
+     "detail": "2026/11 營收 YoY +13.7%（前5月平均 +12.6%），MoM -2.7%",
+     "metrics": {
+      "yoy": 0.1373,
+      "prev_avg": 0.1264,
+      "mom": -0.0273,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.7971896256522704,
+     "detail": "股價位於 3 年區間 32%；PBR 0.60（4 年百分位 3%）；PER 12.5",
+     "metrics": {
+      "price_pos": 0.3228,
+      "pbr": 0.6,
+      "pbr_pct": 0.0313,
+      "per": 12.46
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.0,
+     "detail": "近 8 週千張大戶 87.40% → 86.64%（-0.76 個百分點，29% 週上升）；股東人數 +0.8%",
+     "metrics": {
+      "d_pct": -0.76,
+      "up_ratio": 0.2857,
+      "d_holders": 0.0084
+     }
+    },
+    "insider": {
+     "score": 0.0003219714743352142,
+     "detail": "董監持股月變動 +0.00%，近3個月 -0.02%",
+     "metrics": {
+      "chg": 0.0,
+      "chg3": -0.0002
+     }
+    },
+    "media": {
+     "score": 0.2857142857142857,
+     "detail": "近90日新聞約 55 則；PTT 股板近90日 4 篇",
+     "metrics": {
+      "news": 55.0,
+      "ptt": 4.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E9%81%A0%E6%9D%B1%E6%96%B0%201402&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E9%81%A0%E6%9D%B1%E6%96%B0",
+    "dcard": "https://www.dcard.tw/search?query=%E9%81%A0%E6%9D%B1%E6%96%B0&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E9%81%A0%E6%9D%B1%E6%96%B0",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1402"
+   }
+  },
+  {
+   "code": "1598",
+   "name": "岱宇",
+   "market": "twse",
+   "industry": "化學生技醫療、生技醫療業、運動休閒",
+   "group": "化學生技醫療",
+   "score": 40.5,
+   "coverage": 1.0,
+   "close": 19.05,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [],
+   "signals": {
+    "base": {
+     "score": 0.8332348063686372,
+     "detail": "約 50 週箱型整理，區間 16.40–21.87（振幅 33%），現價位於箱內 48%；整理前高點比箱頂高 49%，屬跌深後打底",
+     "metrics": {
+      "days": 250.0,
+      "range": 0.3335,
+      "box_high": 21.8699,
+      "box_low": 16.4,
+      "pos": 0.4845,
+      "prior_drop": 0.4853
+     }
+    },
+    "volume_dry": {
+     "score": 0.5927826683667224,
+     "detail": "20日均量為年均量的 75%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.749,
+      "choke": true,
+      "avg20_lots": 215.9007
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.24685032649204233,
+     "detail": "5/10/20/60日均線差距 2.2%，近20日有 4 日差距 ≤ 4%；未成多頭排列；60日線下彎",
+     "metrics": {
+      "spread": 0.022,
+      "full_bull": false,
+      "days_tight": 4.0,
+      "ma_long_slope": -0.015
+     }
+    },
+    "margin": {
+     "score": 0.149500563160384,
+     "detail": "融資餘額 2,072 張，60日 -0%",
+     "metrics": {
+      "balance": 2072.0,
+      "chg60": -0.0043,
+      "near_low": false
+     }
+    },
+    "smart_money": {
+     "score": 0.017142857142857144,
+     "detail": "法人近20日淨買 -584 張（占量 -13.5%，15% 天買超）；60日資金流 CMF -0.02",
+     "metrics": {
+      "cmf": -0.0192,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.884090909090909,
+     "detail": "過去兩年有 55% 月份營收年減；一年前的近12月營收較前一年 -11%；目前本益比為負/不適用（虧損中）",
+     "metrics": {
+      "neg_ratio": 0.5455,
+      "ttm_drop": -0.1075,
+      "loss": true
+     }
+    },
+    "yoy_turn": {
+     "score": 0.5,
+     "detail": "2026/11 營收 YoY +34.0%（前5月平均 +18.3%），MoM +4.0%",
+     "metrics": {
+      "yoy": 0.3402,
+      "prev_avg": 0.183,
+      "mom": 0.0398,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.9352259998332529,
+     "detail": "股價位於 3 年區間 16%；PBR 0.75（4 年百分位 10%）；PER 不適用（虧損）",
+     "metrics": {
+      "price_pos": 0.1648,
+      "pbr": 0.75,
+      "pbr_pct": 0.0971,
+      "per": 0.0
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.092517264213414,
+     "detail": "近 8 週千張大戶 53.03% → 52.67%（-0.36 個百分點，43% 週上升）；股東人數 -1.5%",
+     "metrics": {
+      "d_pct": -0.36,
+      "up_ratio": 0.4286,
+      "d_holders": -0.0154
+     }
+    },
+    "insider": {
+     "score": 0.03568215982328482,
+     "detail": "董監持股月變動 +0.04%，近3個月 +0.04%",
+     "metrics": {
+      "chg": 0.0004,
+      "chg3": 0.0004
+     }
+    },
+    "media": {
+     "score": 0.44805194805194803,
+     "detail": "近90日新聞約 21 則；PTT 股板近90日 3 篇",
+     "metrics": {
+      "news": 21.0,
+      "ptt": 3.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E5%B2%B1%E5%AE%87%201598&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E5%B2%B1%E5%AE%87",
+    "dcard": "https://www.dcard.tw/search?query=%E5%B2%B1%E5%AE%87&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E5%B2%B1%E5%AE%87",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1598"
+   }
+  },
+  {
    "code": "1264",
    "name": "德麥",
    "market": "tpex",
@@ -978,12 +3640,668 @@
    }
   },
   {
+   "code": "1451",
+   "name": "年興",
+   "market": "twse",
+   "industry": "紡織纖維",
+   "group": "紡織纖維",
+   "score": 39.7,
+   "coverage": 1.0,
+   "close": 16.7,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [],
+   "signals": {
+    "base": {
+     "score": 0.9547771632067952,
+     "detail": "約 50 週箱型整理，區間 16.28–17.75（振幅 9%），現價位於箱內 29%",
+     "metrics": {
+      "days": 250.0,
+      "range": 0.0904,
+      "box_high": 17.75,
+      "box_low": 16.2777,
+      "pos": 0.2868,
+      "prior_drop": 0.1348
+     }
+    },
+    "volume_dry": {
+     "score": 0.9994788146279752,
+     "detail": "20日均量為年均量的 40%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.4004,
+      "choke": true,
+      "avg20_lots": 64.5939
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.29887731979839094,
+     "detail": "5/10/20/60日均線差距 1.8%，近20日有 20 日差距 ≤ 4%；未成多頭排列；60日線下彎",
+     "metrics": {
+      "spread": 0.0183,
+      "full_bull": false,
+      "days_tight": 20.0,
+      "ma_long_slope": -0.0051
+     }
+    },
+    "margin": {
+     "score": 0.12788844621513942,
+     "detail": "融資餘額 708 張，60日 +25%",
+     "metrics": {
+      "balance": 708.0,
+      "chg60": 0.2465,
+      "near_low": false
+     }
+    },
+    "smart_money": {
+     "score": 0.04,
+     "detail": "法人近20日淨買 -24 張（占量 -1.9%，35% 天買超）；60日資金流 CMF -0.06",
+     "metrics": {
+      "cmf": -0.0603,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.5409090909090909,
+     "detail": "過去兩年有 45% 月份營收年減；一年前的近12月營收較前一年 -6%",
+     "metrics": {
+      "neg_ratio": 0.4545,
+      "ttm_drop": -0.0583,
+      "loss": false
+     }
+    },
+    "yoy_turn": {
+     "score": 0.0,
+     "detail": "2026/11 營收 YoY -5.2%（前5月平均 +21.9%），MoM -13.5%",
+     "metrics": {
+      "yoy": -0.0519,
+      "prev_avg": 0.2194,
+      "mom": -0.1347,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.7761895776485646,
+     "detail": "股價位於 3 年區間 38%；PBR 0.43（4 年百分位 2%）；PER 9.8",
+     "metrics": {
+      "price_pos": 0.3798,
+      "pbr": 0.43,
+      "pbr_pct": 0.0181,
+      "per": 9.82
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.1990263638792861,
+     "detail": "近 8 週千張大戶 56.68% → 56.73%（+0.05 個百分點，57% 週上升）；股東人數 -0.6%",
+     "metrics": {
+      "d_pct": 0.05,
+      "up_ratio": 0.5714,
+      "d_holders": -0.0056
+     }
+    },
+    "insider": {
+     "score": 0.0,
+     "detail": "董監持股月變動 +0.00%，近3個月 +0.00%",
+     "metrics": {
+      "chg": 0.0,
+      "chg3": 0.0
+     }
+    },
+    "media": {
+     "score": 0.551948051948052,
+     "detail": "近90日新聞約 7 則；PTT 股板近90日 6 篇",
+     "metrics": {
+      "news": 7.0,
+      "ptt": 6.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E5%B9%B4%E8%88%88%201451&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E5%B9%B4%E8%88%88",
+    "dcard": "https://www.dcard.tw/search?query=%E5%B9%B4%E8%88%88&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E5%B9%B4%E8%88%88",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1451"
+   }
+  },
+  {
+   "code": "1565",
+   "name": "精華",
+   "market": "tpex",
+   "industry": "生技醫療業",
+   "group": "生技醫療業",
+   "score": 38.9,
+   "coverage": 1.0,
+   "close": 82.7,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [],
+   "signals": {
+    "base": {
+     "score": 0.6680186489840726,
+     "detail": "約 34 週箱型整理，區間 77.00–99.69（振幅 29%），現價位於箱內 25%；整理前高點比箱頂高 113%，屬跌深後打底",
+     "metrics": {
+      "days": 170.0,
+      "range": 0.2947,
+      "box_high": 99.6944,
+      "box_low": 77.0,
+      "pos": 0.2512,
+      "prior_drop": 1.1284
+     }
+    },
+    "volume_dry": {
+     "score": 0.7991368863501127,
+     "detail": "20日均量為年均量的 57%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.5722,
+      "choke": true,
+      "avg20_lots": 86.9098
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.0,
+     "detail": "5/10/20/60日均線差距 5.7%，近20日有 0 日差距 ≤ 4%；未成多頭排列；60日線下彎",
+     "metrics": {
+      "spread": 0.0565,
+      "full_bull": false,
+      "days_tight": 0.0,
+      "ma_long_slope": -0.0192
+     }
+    },
+    "margin": {
+     "score": 0.09470899470899471,
+     "detail": "融資餘額 1,440 張，60日 +15%",
+     "metrics": {
+      "balance": 1440.0,
+      "chg60": 0.1456,
+      "near_low": false
+     }
+    },
+    "smart_money": {
+     "score": 0.4685714285714287,
+     "detail": "法人近20日淨買 +268 張（占量 +15.4%，55% 天買超）；60日資金流 CMF -0.04",
+     "metrics": {
+      "cmf": -0.0435,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.85,
+     "detail": "過去兩年有 82% 月份營收年減；一年前的近12月營收較前一年 -7%",
+     "metrics": {
+      "neg_ratio": 0.8182,
+      "ttm_drop": -0.0657,
+      "loss": false
+     }
+    },
+    "yoy_turn": {
+     "score": 0.18348210125233114,
+     "detail": "2026/11 營收 YoY -6.4%（前5月平均 -11.4%），MoM +0.2%",
+     "metrics": {
+      "yoy": -0.0644,
+      "prev_avg": -0.1145,
+      "mom": 0.0023,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.9805,
+     "detail": "股價位於 3 年區間 4%；PBR 0.64（4 年百分位 2%）；PER 11.9",
+     "metrics": {
+      "price_pos": 0.0422,
+      "pbr": 0.64,
+      "pbr_pct": 0.0222,
+      "per": 11.95
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.26464285714285696,
+     "detail": "近 8 週千張大戶 10.41% → 10.76%（+0.35 個百分點，43% 週上升）；股東人數 +1.0%",
+     "metrics": {
+      "d_pct": 0.35,
+      "up_ratio": 0.4286,
+      "d_holders": 0.0104
+     }
+    },
+    "insider": {
+     "score": 0.0,
+     "detail": "董監持股月變動 +0.00%，近3個月 +0.00%",
+     "metrics": {
+      "chg": 0.0,
+      "chg3": 0.0
+     }
+    },
+    "media": {
+     "score": 0.3246753246753247,
+     "detail": "近90日新聞約 17 則；PTT 股板近90日 6 篇",
+     "metrics": {
+      "news": 17.0,
+      "ptt": 6.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E7%B2%BE%E8%8F%AF%201565&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E7%B2%BE%E8%8F%AF",
+    "dcard": "https://www.dcard.tw/search?query=%E7%B2%BE%E8%8F%AF&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E7%B2%BE%E8%8F%AF",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1565"
+   }
+  },
+  {
+   "code": "1731",
+   "name": "美吾華",
+   "market": "twse",
+   "industry": "化學生技醫療、生技醫療業",
+   "group": "化學生技醫療",
+   "score": 37.9,
+   "coverage": 1.0,
+   "close": 22.05,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [],
+   "signals": {
+    "base": {
+     "score": 0.9479803550870378,
+     "detail": "約 50 週箱型整理，區間 20.11–22.20（振幅 10%），現價位於箱內 93%",
+     "metrics": {
+      "days": 250.0,
+      "range": 0.104,
+      "box_high": 22.2,
+      "box_low": 20.108,
+      "pos": 0.9283,
+      "prior_drop": 0.068
+     }
+    },
+    "volume_dry": {
+     "score": 0.3,
+     "detail": "20日均量為年均量的 124%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 1.2413,
+      "choke": true,
+      "avg20_lots": 156.0326
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.5151643862820814,
+     "detail": "5/10/20/60日均線差距 3.5%，近20日有 20 日差距 ≤ 4%；完全多頭排列；60日線上揚",
+     "metrics": {
+      "spread": 0.0353,
+      "full_bull": true,
+      "days_tight": 20.0,
+      "ma_long_slope": 0.006
+     }
+    },
+    "margin": {
+     "score": 0.33646627061001333,
+     "detail": "融資餘額 245 張，60日 -8%",
+     "metrics": {
+      "balance": 245.0,
+      "chg60": -0.0824,
+      "near_low": false
+     }
+    },
+    "smart_money": {
+     "score": 0.5402046970182023,
+     "detail": "法人近20日淨買 +249 張（占量 +8.0%，65% 天買超）；60日資金流 CMF +0.02",
+     "metrics": {
+      "cmf": 0.0171,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.0,
+     "detail": "過去兩年有 9% 月份營收年減；一年前的近12月營收較前一年 +6%",
+     "metrics": {
+      "neg_ratio": 0.0909,
+      "ttm_drop": 0.061,
+      "loss": false
+     }
+    },
+    "yoy_turn": {
+     "score": 0.5,
+     "detail": "2026/11 營收 YoY +24.1%（前5月平均 +13.0%），MoM +2.5%",
+     "metrics": {
+      "yoy": 0.2405,
+      "prev_avg": 0.1301,
+      "mom": 0.0249,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.46649999999999997,
+     "detail": "股價位於 3 年區間 71%；PBR 1.27（4 年百分位 20%）；PER 13.1",
+     "metrics": {
+      "price_pos": 0.7051,
+      "pbr": 1.27,
+      "pbr_pct": 0.2,
+      "per": 13.05
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.06690718268284712,
+     "detail": "近 8 週千張大戶 51.75% → 51.75%（+0.00 個百分點，0% 週上升）；股東人數 -1.1%",
+     "metrics": {
+      "d_pct": 0.0,
+      "up_ratio": 0.0,
+      "d_holders": -0.0112
+     }
+    },
+    "insider": {
+     "score": 0.0,
+     "detail": "董監持股月變動 +0.00%，近3個月 +0.00%",
+     "metrics": {
+      "chg": 0.0,
+      "chg3": 0.0
+     }
+    },
+    "media": {
+     "score": 0.4383116883116883,
+     "detail": "近90日新聞約 12 則；PTT 股板近90日 6 篇",
+     "metrics": {
+      "news": 12.0,
+      "ptt": 6.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E7%BE%8E%E5%90%BE%E8%8F%AF%201731&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E7%BE%8E%E5%90%BE%E8%8F%AF",
+    "dcard": "https://www.dcard.tw/search?query=%E7%BE%8E%E5%90%BE%E8%8F%AF&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E7%BE%8E%E5%90%BE%E8%8F%AF",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1731"
+   }
+  },
+  {
+   "code": "1319",
+   "name": "東陽",
+   "market": "twse",
+   "industry": "汽車工業",
+   "group": "汽車工業",
+   "score": 37.8,
+   "coverage": 1.0,
+   "close": 76.1,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [],
+   "signals": {
+    "base": {
+     "score": 0.5414442659261962,
+     "detail": "約 24 週箱型整理，區間 63.70–83.90（振幅 32%），現價位於箱內 61%；整理前高點比箱頂高 52%，屬跌深後打底",
+     "metrics": {
+      "days": 120.0,
+      "range": 0.3171,
+      "box_high": 83.9,
+      "box_low": 63.7,
+      "pos": 0.6139,
+      "prior_drop": 0.5183
+     }
+    },
+    "volume_dry": {
+     "score": 0.7864185324104882,
+     "detail": "20日均量為年均量的 58%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.5831,
+      "choke": true,
+      "avg20_lots": 1942.4828
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.0,
+     "detail": "5/10/20/60日均線差距 6.5%，近20日有 0 日差距 ≤ 4%；未成多頭排列；60日線下彎",
+     "metrics": {
+      "spread": 0.065,
+      "full_bull": false,
+      "days_tight": 0.0,
+      "ma_long_slope": -0.0155
+     }
+    },
+    "margin": {
+     "score": 0.9457392571012381,
+     "detail": "融資餘額 5,029 張，60日 -27%；處於近120日低點",
+     "metrics": {
+      "balance": 5029.0,
+      "chg60": -0.2674,
+      "near_low": true
+     }
+    },
+    "smart_money": {
+     "score": 0.48000000000000004,
+     "detail": "法人近20日淨買 +3,443 張（占量 +8.9%，60% 天買超）；60日資金流 CMF -0.07",
+     "metrics": {
+      "cmf": -0.0738,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.8306818181818183,
+     "detail": "過去兩年有 59% 月份營收年減；一年前的近12月營收較前一年 -1%",
+     "metrics": {
+      "neg_ratio": 0.5909,
+      "ttm_drop": -0.0093,
+      "loss": false
+     }
+    },
+    "yoy_turn": {
+     "score": 0.1,
+     "detail": "2026/11 營收 YoY -0.7%（前5月平均 +6.5%），MoM +10.5%",
+     "metrics": {
+      "yoy": -0.0071,
+      "prev_avg": 0.0651,
+      "mom": 0.1052,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.6535233362185014,
+     "detail": "股價位於 3 年區間 19%；PBR 1.62（4 年百分位 40%）；PER 11.8",
+     "metrics": {
+      "price_pos": 0.1947,
+      "pbr": 1.62,
+      "pbr_pct": 0.4041,
+      "per": 11.84
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.0,
+     "detail": "近 8 週千張大戶 76.67% → 74.14%（-2.53 個百分點，14% 週上升）；股東人數 +1.0%",
+     "metrics": {
+      "d_pct": -2.53,
+      "up_ratio": 0.1429,
+      "d_holders": 0.0102
+     }
+    },
+    "insider": {
+     "score": 0.0,
+     "detail": "董監持股月變動 +0.00%，近3個月 +0.00%",
+     "metrics": {
+      "chg": 0.0,
+      "chg3": 0.0
+     }
+    },
+    "media": {
+     "score": 0.21428571428571427,
+     "detail": "近90日新聞約 43 則；PTT 股板近90日 5 篇",
+     "metrics": {
+      "news": 43.0,
+      "ptt": 5.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E6%9D%B1%E9%99%BD%201319&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E6%9D%B1%E9%99%BD",
+    "dcard": "https://www.dcard.tw/search?query=%E6%9D%B1%E9%99%BD&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E6%9D%B1%E9%99%BD",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1319"
+   }
+  },
+  {
+   "code": "1432",
+   "name": "大魯閣",
+   "market": "twse",
+   "industry": "貿易百貨、運動休閒",
+   "group": "貿易百貨",
+   "score": 37.2,
+   "coverage": 0.92,
+   "close": 13.75,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [],
+   "signals": {
+    "base": {
+     "score": 0.7248931556669439,
+     "detail": "約 40 週箱型整理，區間 12.80–16.89（振幅 32%），現價位於箱內 23%；整理前高點比箱頂高 30%，屬跌深後打底",
+     "metrics": {
+      "days": 200.0,
+      "range": 0.3194,
+      "box_high": 16.8889,
+      "box_low": 12.8,
+      "pos": 0.2323,
+      "prior_drop": 0.3026
+     }
+    },
+    "volume_dry": {
+     "score": 1.0,
+     "detail": "20日均量為年均量的 15%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.1485,
+      "choke": true,
+      "avg20_lots": 47.7884
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.0,
+     "detail": "5/10/20/60日均線差距 6.9%，近20日有 0 日差距 ≤ 4%；未成多頭排列；60日線下彎",
+     "metrics": {
+      "spread": 0.0694,
+      "full_bull": false,
+      "days_tight": 0.0,
+      "ma_long_slope": -0.0196
+     }
+    },
+    "margin": {
+     "score": null,
+     "detail": "融資餘額過小，不具參考性",
+     "metrics": {}
+    },
+    "smart_money": {
+     "score": 0.18755951265968518,
+     "detail": "法人近20日淨買 -26 張（占量 -2.8%，30% 天買超）；60日資金流 CMF +0.05",
+     "metrics": {
+      "cmf": 0.0536,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.734090909090909,
+     "detail": "過去兩年有 55% 月份營收年減；一年前的近12月營收較前一年 +5%",
+     "metrics": {
+      "neg_ratio": 0.5455,
+      "ttm_drop": 0.0482,
+      "loss": false
+     }
+    },
+    "yoy_turn": {
+     "score": 0.0,
+     "detail": "2026/11 營收 YoY -38.6%（前5月平均 -36.7%），MoM -9.9%",
+     "metrics": {
+      "yoy": -0.3862,
+      "prev_avg": -0.3665,
+      "mom": -0.0993,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.9565263125473173,
+     "detail": "股價位於 3 年區間 11%；PBR 1.14（4 年百分位 8%）；PER 2.8",
+     "metrics": {
+      "price_pos": 0.1118,
+      "pbr": 1.14,
+      "pbr_pct": 0.0815,
+      "per": 2.82
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.0,
+     "detail": "近 8 週千張大戶 53.30% → 52.30%（-1.00 個百分點，14% 週上升）；股東人數 +0.4%",
+     "metrics": {
+      "d_pct": -1.0,
+      "up_ratio": 0.1429,
+      "d_holders": 0.0041
+     }
+    },
+    "insider": {
+     "score": 0.0,
+     "detail": "董監持股月變動 -0.03%，近3個月 -0.06%",
+     "metrics": {
+      "chg": -0.0003,
+      "chg3": -0.0006
+     }
+    },
+    "media": {
+     "score": 0.672077922077922,
+     "detail": "近90日新聞約 8 則；PTT 股板近90日 4 篇",
+     "metrics": {
+      "news": 8.0,
+      "ptt": 4.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E5%A4%A7%E9%AD%AF%E9%96%A3%201432&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E5%A4%A7%E9%AD%AF%E9%96%A3",
+    "dcard": "https://www.dcard.tw/search?query=%E5%A4%A7%E9%AD%AF%E9%96%A3&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E5%A4%A7%E9%AD%AF%E9%96%A3",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1432"
+   }
+  },
+  {
    "code": "1104",
    "name": "環泥",
    "market": "twse",
    "industry": "水泥工業",
    "group": "水泥工業",
-   "score": 36.6,
+   "score": 36.2,
    "coverage": 1.0,
    "close": 25.2,
    "date": "2026-12-23",
@@ -1061,7 +4379,7 @@
      }
     },
     "valuation": {
-     "score": 0.8319351288663113,
+     "score": 0.8319352656503318,
      "detail": "股價位於 3 年區間 30%；PBR 0.71（4 年百分位 11%）；PER 10.0",
      "metrics": {
       "price_pos": 0.3006,
@@ -1093,11 +4411,11 @@
      }
     },
     "media": {
-     "score": 0.6493506493506493,
-     "detail": "近90日新聞約 9 則；PTT 股板近90日 4 篇",
+     "score": 0.577922077922078,
+     "detail": "近90日新聞約 9 則；PTT 股板近90日 5 篇",
      "metrics": {
       "news": 9.0,
-      "ptt": 4.0
+      "ptt": 5.0
      }
     }
    },
@@ -1107,6 +4425,402 @@
     "dcard": "https://www.dcard.tw/search?query=%E7%92%B0%E6%B3%A5&forum=stock",
     "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E7%92%B0%E6%B3%A5",
     "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1104"
+   }
+  },
+  {
+   "code": "1437",
+   "name": "勤益控",
+   "market": "twse",
+   "industry": "其他",
+   "group": "其他",
+   "score": 35.1,
+   "coverage": 1.0,
+   "close": 30.1,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [],
+   "signals": {
+    "base": {
+     "score": 0.8899120280364468,
+     "detail": "約 50 週箱型整理，區間 27.09–33.05（振幅 22%），現價位於箱內 51%",
+     "metrics": {
+      "days": 250.0,
+      "range": 0.2202,
+      "box_high": 33.0505,
+      "box_low": 27.0867,
+      "pos": 0.5053,
+      "prior_drop": 0.0556
+     }
+    },
+    "volume_dry": {
+     "score": 0.6304316828714094,
+     "detail": "20日均量為年均量的 72%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.7168,
+      "choke": true,
+      "avg20_lots": 91.2748
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.25018395933760923,
+     "detail": "5/10/20/60日均線差距 2.2%，近20日有 8 日差距 ≤ 4%；未成多頭排列；60日線下彎",
+     "metrics": {
+      "spread": 0.0218,
+      "full_bull": false,
+      "days_tight": 8.0,
+      "ma_long_slope": -0.0113
+     }
+    },
+    "margin": {
+     "score": 0.26443061795002876,
+     "detail": "融資餘額 2,803 張，60日 -9%",
+     "metrics": {
+      "balance": 2803.0,
+      "chg60": -0.0914,
+      "near_low": false
+     }
+    },
+    "smart_money": {
+     "score": 0.028571428571428577,
+     "detail": "法人近20日淨買 -189 張（占量 -10.3%，25% 天買超）；60日資金流 CMF -0.20",
+     "metrics": {
+      "cmf": -0.201,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.3477272727272727,
+     "detail": "過去兩年有 36% 月份營收年減；一年前的近12月營收較前一年 +14%",
+     "metrics": {
+      "neg_ratio": 0.3636,
+      "ttm_drop": 0.1388,
+      "loss": false
+     }
+    },
+    "yoy_turn": {
+     "score": 0.1,
+     "detail": "2026/11 營收 YoY -18.1%（前5月平均 +6.7%），MoM +2.5%",
+     "metrics": {
+      "yoy": -0.1812,
+      "prev_avg": 0.0666,
+      "mom": 0.0249,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.7218984237300106,
+     "detail": "股價位於 3 年區間 45%；PBR 0.69（4 年百分位 4%）；PER 8.1",
+     "metrics": {
+      "price_pos": 0.4476,
+      "pbr": 0.69,
+      "pbr_pct": 0.037,
+      "per": 8.14
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.05265030238349344,
+     "detail": "近 8 週千張大戶 67.36% → 67.34%（-0.02 個百分點，86% 週上升）；股東人數 -0.9%",
+     "metrics": {
+      "d_pct": -0.02,
+      "up_ratio": 0.8571,
+      "d_holders": -0.0088
+     }
+    },
+    "insider": {
+     "score": 0.03808452587369615,
+     "detail": "董監持股月變動 +0.03%，近3個月 +0.10%",
+     "metrics": {
+      "chg": 0.0003,
+      "chg3": 0.001
+     }
+    },
+    "media": {
+     "score": 0.9090909090909092,
+     "detail": "近90日新聞約 7 則；PTT 股板近90日 1 篇",
+     "metrics": {
+      "news": 7.0,
+      "ptt": 1.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E5%8B%A4%E7%9B%8A%E6%8E%A7%201437&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E5%8B%A4%E7%9B%8A%E6%8E%A7",
+    "dcard": "https://www.dcard.tw/search?query=%E5%8B%A4%E7%9B%8A%E6%8E%A7&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E5%8B%A4%E7%9B%8A%E6%8E%A7",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1437"
+   }
+  },
+  {
+   "code": "1342",
+   "name": "八貫",
+   "market": "twse",
+   "industry": "其他",
+   "group": "其他",
+   "score": 34.1,
+   "coverage": 1.0,
+   "close": 91.6,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [],
+   "signals": {
+    "base": {
+     "score": 0.6631741821396993,
+     "detail": "約 36 週箱型整理，區間 87.00–117.50（振幅 35%），現價位於箱內 15%",
+     "metrics": {
+      "days": 180.0,
+      "range": 0.3506,
+      "box_high": 117.5,
+      "box_low": 87.0,
+      "pos": 0.1508,
+      "prior_drop": -0.0206
+     }
+    },
+    "volume_dry": {
+     "score": 1.0,
+     "detail": "20日均量為年均量的 22%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.2194,
+      "choke": true,
+      "avg20_lots": 85.752
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.0,
+     "detail": "5/10/20/60日均線差距 5.0%，近20日有 5 日差距 ≤ 4%；未成多頭排列；60日線下彎",
+     "metrics": {
+      "spread": 0.0505,
+      "full_bull": false,
+      "days_tight": 5.0,
+      "ma_long_slope": -0.0164
+     }
+    },
+    "margin": {
+     "score": 0.5348454796176659,
+     "detail": "融資餘額 439 張，60日 -15%",
+     "metrics": {
+      "balance": 439.0,
+      "chg60": -0.1541,
+      "near_low": false
+     }
+    },
+    "smart_money": {
+     "score": 0.06285714285714288,
+     "detail": "法人近20日淨買 -60 張（占量 -3.5%，55% 天買超）；60日資金流 CMF -0.17",
+     "metrics": {
+      "cmf": -0.1717,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.0,
+     "detail": "過去兩年有 5% 月份營收年減；一年前的近12月營收較前一年 +13%",
+     "metrics": {
+      "neg_ratio": 0.0455,
+      "ttm_drop": 0.1293,
+      "loss": false
+     }
+    },
+    "yoy_turn": {
+     "score": 0.5,
+     "detail": "2026/11 營收 YoY +37.4%（前5月平均 +52.4%），MoM +4.8%",
+     "metrics": {
+      "yoy": 0.3735,
+      "prev_avg": 0.5237,
+      "mom": 0.0482,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.5499366916596425,
+     "detail": "股價位於 3 年區間 42%；PBR 2.96（4 年百分位 18%）；PER 12.6",
+     "metrics": {
+      "price_pos": 0.4225,
+      "pbr": 2.96,
+      "pbr_pct": 0.1819,
+      "per": 12.62
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.10424187725631784,
+     "detail": "近 8 週千張大戶 51.25% → 51.25%（+0.00 個百分點，0% 週上升）；股東人數 -1.7%",
+     "metrics": {
+      "d_pct": 0.0,
+      "up_ratio": 0.0,
+      "d_holders": -0.0174
+     }
+    },
+    "insider": {
+     "score": 0.0316136730123695,
+     "detail": "董監持股月變動 +0.00%，近3個月 +0.16%",
+     "metrics": {
+      "chg": 0.0,
+      "chg3": 0.0016
+     }
+    },
+    "media": {
+     "score": 0.4253246753246753,
+     "detail": "近90日新聞約 22 則；PTT 股板近90日 3 篇",
+     "metrics": {
+      "news": 22.0,
+      "ptt": 3.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E5%85%AB%E8%B2%AB%201342&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E5%85%AB%E8%B2%AB",
+    "dcard": "https://www.dcard.tw/search?query=%E5%85%AB%E8%B2%AB&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E5%85%AB%E8%B2%AB",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1342"
+   }
+  },
+  {
+   "code": "1720",
+   "name": "生達",
+   "market": "twse",
+   "industry": "化學生技醫療、生技醫療業",
+   "group": "化學生技醫療",
+   "score": 33.3,
+   "coverage": 1.0,
+   "close": 55.3,
+   "date": "2026-12-23",
+   "trigger": {
+    "fired": false,
+    "detail": ""
+   },
+   "flags": [],
+   "signals": {
+    "base": {
+     "score": 0.9399339616633153,
+     "detail": "約 50 週箱型整理，區間 51.69–57.90（振幅 12%），現價位於箱內 58%",
+     "metrics": {
+      "days": 250.0,
+      "range": 0.1201,
+      "box_high": 57.9,
+      "box_low": 51.6903,
+      "pos": 0.5813,
+      "prior_drop": 0.0943
+     }
+    },
+    "volume_dry": {
+     "score": 0.6918679060665492,
+     "detail": "20日均量為年均量的 66%；近60日出現一年最低量（窒息量）",
+     "metrics": {
+      "ratio": 0.6641,
+      "choke": true,
+      "avg20_lots": 199.4879
+     }
+    },
+    "ma_squeeze": {
+     "score": 0.12979203127895397,
+     "detail": "5/10/20/60日均線差距 3.1%，近20日有 5 日差距 ≤ 4%；未成多頭排列；60日線下彎",
+     "metrics": {
+      "spread": 0.0306,
+      "full_bull": false,
+      "days_tight": 5.0,
+      "ma_long_slope": -0.0059
+     }
+    },
+    "margin": {
+     "score": 0.4477615511036219,
+     "detail": "融資餘額 289 張，60日 -12%",
+     "metrics": {
+      "balance": 289.0,
+      "chg60": -0.1162,
+      "near_low": false
+     }
+    },
+    "smart_money": {
+     "score": 0.057142857142857155,
+     "detail": "法人近20日淨買 -250 張（占量 -6.3%，50% 天買超）；60日資金流 CMF -0.14",
+     "metrics": {
+      "cmf": -0.1428,
+      "branch_ratio": null
+     }
+    },
+    "turnaround": {
+     "score": 0.15454545454545449,
+     "detail": "過去兩年有 27% 月份營收年減；一年前的近12月營收較前一年 +4%",
+     "metrics": {
+      "neg_ratio": 0.2727,
+      "ttm_drop": 0.0362,
+      "loss": false
+     }
+    },
+    "yoy_turn": {
+     "score": 0.4,
+     "detail": "2026/11 營收 YoY +6.3%（前5月平均 +6.2%），MoM -0.8%",
+     "metrics": {
+      "yoy": 0.0628,
+      "prev_avg": 0.0619,
+      "mom": -0.0076,
+      "turned": false
+     }
+    },
+    "valuation": {
+     "score": 0.5036,
+     "detail": "股價位於 3 年區間 60%；PBR 1.68（4 年百分位 8%）；PER 10.8",
+     "metrics": {
+      "price_pos": 0.6038,
+      "pbr": 1.68,
+      "pbr_pct": 0.084,
+      "per": 10.84
+     }
+    },
+    "theme": {
+     "score": 0.0,
+     "detail": "未列入題材清單",
+     "metrics": {}
+    },
+    "big_holder": {
+     "score": 0.021189591078066616,
+     "detail": "近 8 週千張大戶 61.35% → 61.30%（-0.05 個百分點，43% 週上升）；股東人數 -0.4%",
+     "metrics": {
+      "d_pct": -0.05,
+      "up_ratio": 0.4286,
+      "d_holders": -0.0035
+     }
+    },
+    "insider": {
+     "score": 0.0,
+     "detail": "董監持股月變動 +0.00%，近3個月 -0.00%",
+     "metrics": {
+      "chg": 0.0,
+      "chg3": -0.0
+     }
+    },
+    "media": {
+     "score": 0.29545454545454547,
+     "detail": "近90日新聞約 12 則；PTT 股板近90日 10 篇",
+     "metrics": {
+      "news": 12.0,
+      "ptt": 10.0
+     }
+    }
+   },
+   "links": {
+    "news": "https://news.google.com/search?q=%E7%94%9F%E9%81%94%201720&hl=zh-TW",
+    "ptt": "https://www.ptt.cc/bbs/Stock/search?q=%E7%94%9F%E9%81%94",
+    "dcard": "https://www.dcard.tw/search?query=%E7%94%9F%E9%81%94&forum=stock",
+    "mobile01": "https://www.mobile01.com/googlesearch.php?q=%E7%94%9F%E9%81%94",
+    "goodinfo": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1720"
    }
   },
   {
