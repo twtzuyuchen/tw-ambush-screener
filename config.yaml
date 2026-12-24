@@ -89,3 +89,7 @@ output:
   max_per_industry: 10    # 同一產業最多列幾檔
   top_n: 0                # 總檔數上限；0 = 不限
   min_coverage: 0.5       # 可用訊號權重低於此比例者不列入
+  guardrails:             # 全市場（limit=0）產出護欄：異常時不覆寫正式結果、workflow 紅燈
+    min_universe: 1000          # 股票池低於此檔數視為清單抓取失敗
+    min_price_coverage: 0.5     # 價格取得率低於此比例視為 yfinance 限流
+    min_stage2_ratio: 0.5       # 深入分析完成率低於此比例視為 FinMind 額度不足

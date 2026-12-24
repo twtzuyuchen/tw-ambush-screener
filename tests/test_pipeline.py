@@ -81,6 +81,9 @@ def offline(monkeypatch, tmp_path):
         c = real(p)
         if str(p).endswith("config.yaml"):
             c["paths"] = {"data": str(tmp_path / "data"), "docs": str(tmp_path / "docs")}
+            # 合成股票池只有 3 檔，放寬全市場護欄下限（護欄本身另有專門測試）
+            c["output"]["guardrails"] = {"min_universe": 0, "min_price_coverage": 0,
+                                         "min_stage2_ratio": 0}
             c["universe"]["min_avg_lots"] = 0
             c["finmind"]["use_holding_shares"] = True
         return c
@@ -136,3 +139,64 @@ def test_industry_cap():
     assert sum(r["group"] == "半導體業" for r in out) == 10
     assert sum(r["group"] == "航運業" for r in out) == 5
     assert [r["score"] for r in out] == sorted([r["score"] for r in out], reverse=True)
+
+
+# ---------------------------------------------------------------- 產出護欄
+HEALTHY = dict(limit=0, universe_size=1800, price_count=1750, stage1_count=80,
+               finalists_count=80, stage2_count=80, coverage_ok_count=60,
+               items_count=40)
+
+
+def test_guardrail_accepts_healthy_full_market():
+    main.check_guardrails(**HEALTHY)  # 不應 raise
+
+
+def test_guardrail_rejects_small_universe():
+    with pytest.raises(main.GuardrailError, match="股票池"):
+        main.check_guardrails(**{**HEALTHY, "universe_size": 200, "price_count": 200})
+
+
+def test_guardrail_rejects_low_price_coverage():
+    with pytest.raises(main.GuardrailError, match="價格"):
+        main.check_guardrails(**{**HEALTHY, "price_count": 500})
+
+
+def test_guardrail_rejects_zero_stage1_and_low_stage2():
+    with pytest.raises(main.GuardrailError, match="初選 0"):
+        main.check_guardrails(**{**HEALTHY, "stage1_count": 0})
+    with pytest.raises(main.GuardrailError, match="深入分析"):
+        main.check_guardrails(**{**HEALTHY, "stage2_count": 10})
+
+
+def test_guardrail_rejects_zero_items_with_bad_coverage():
+    with pytest.raises(main.GuardrailError, match="上榜 0"):
+        main.check_guardrails(**{**HEALTHY, "items_count": 0, "coverage_ok_count": 0})
+
+
+def test_guardrail_skipped_in_limit_mode():
+    # limit>0 測試模式不套護欄，股票池小是預期內的
+    main.check_guardrails(**{**HEALTHY, "limit": 200, "universe_size": 200,
+                             "price_count": 200, "items_count": 0,
+                             "coverage_ok_count": 0})
+
+
+def test_negative_limit_rejected():
+    with pytest.raises(ValueError, match="limit"):
+        main.run(limit=-1)
+
+
+def test_limit_mode_writes_to_test_dir_not_docs(offline):
+    items, meta = main.run(limit=2)
+    assert meta["full_market"] is False and meta["limit"] == 2
+    assert not (offline / "docs" / "results.json").exists()
+    out = json.loads((offline / "docs-test" / "results.json").read_text(encoding="utf-8"))
+    assert out["full_market"] is False and out["universe"] == 2
+    md = (offline / "docs-test" / "results.md").read_text(encoding="utf-8")
+    assert "非全市場（limit=2 測試執行）" in md and "股票池 2 檔" in md
+
+
+def test_full_market_header_marks_scope(offline):
+    items, meta = main.run()
+    assert meta["full_market"] is True and meta["limit"] == 0
+    md = (offline / "docs" / "results.md").read_text(encoding="utf-8")
+    assert "掃描範圍：全市場" in md

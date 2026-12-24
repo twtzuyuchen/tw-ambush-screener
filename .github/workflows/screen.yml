@@ -39,7 +39,14 @@ jobs:
           TZ: Asia/Taipei
         run: python -m screener.main --limit "${{ github.event.inputs.limit || 0 }}"
 
+      # limit>0 是手動測試：結果只進 Actions Summary 與 docs-test/，
+      # 不 commit，避免小量測試覆寫正式 docs/ 結果與累積資料。
+      - name: 測試模式說明（不提交）
+        if: ${{ inputs.limit != '' && inputs.limit != '0' }}
+        run: echo "limit=${{ inputs.limit }} 測試執行，未提交正式結果。" >> "$GITHUB_STEP_SUMMARY"
+
       - name: 提交結果與累積資料
+        if: ${{ inputs.limit == '' || inputs.limit == '0' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
