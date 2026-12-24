@@ -2,7 +2,10 @@ name: screen
 
 on:
   schedule:
-    - cron: "0 2 * * 6"   # 每週六台灣時間 10:00（集保週資料已於週五晚間更新）
+    # 觸發式排程：每週三、週六台灣時間 10:00 輕量檢查，距上次成功
+    # 全量更新 ≥45 天才跑全量掃描（公開 repo 60 天沒活動排程會被
+    # GitHub 停用，45 天門檻留緩衝）；未達門檻直接結束、不耗額度。
+    - cron: "0 2 * * 3,6"
   workflow_dispatch:
     inputs:
       limit:
@@ -28,12 +31,20 @@ jobs:
           python-version: "3.11"
           cache: pip
 
-      - run: pip install -r requirements.txt
+      # 純標準庫檢查，不連網、不耗 FinMind 額度；手動觸發永遠跑。
+      - name: 觸發檢查（距上次全量更新是否滿 45 天）
+        id: check
+        run: python -m screener.check_trigger
+
+      - if: steps.check.outputs.should_run == 'true'
+        run: pip install -r requirements.txt
 
       - name: 離線測試
+        if: steps.check.outputs.should_run == 'true'
         run: python -m pytest -q
 
       - name: 執行選股
+        if: steps.check.outputs.should_run == 'true'
         env:
           FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
           TZ: Asia/Taipei
@@ -42,11 +53,11 @@ jobs:
       # limit>0 是手動測試：結果只進 Actions Summary 與 docs-test/，
       # 不 commit，避免小量測試覆寫正式 docs/ 結果與累積資料。
       - name: 測試模式說明（不提交）
-        if: ${{ inputs.limit != '' && inputs.limit != '0' }}
+        if: ${{ steps.check.outputs.should_run == 'true' && inputs.limit != '' && inputs.limit != '0' }}
         run: echo "limit=${{ inputs.limit }} 測試執行，未提交正式結果。" >> "$GITHUB_STEP_SUMMARY"
 
       - name: 提交結果與累積資料
-        if: ${{ inputs.limit == '' || inputs.limit == '0' }}
+        if: ${{ steps.check.outputs.should_run == 'true' && (inputs.limit == '' || inputs.limit == '0') }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
