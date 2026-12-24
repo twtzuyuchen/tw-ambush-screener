@@ -27,8 +27,15 @@ def write(items: list, meta: dict, docs_dir: Path):
     for it in items:
         groups.setdefault(it["group"], []).append(it)
     order = sorted(groups, key=lambda g: -groups[g][0]["score"])
+    if meta.get("full_market"):
+        scope = "全市場"
+    elif meta.get("limit"):
+        scope = f"非全市場（limit={meta['limit']} 測試執行）"
+    else:
+        scope = "掃描範圍未標示"
     lines = [f"# 埋伏股掃描結果 {meta['generated_at']}", "",
-             f"股票池 {meta['universe']} 檔 → 技術面初選 {meta['stage1']} 檔 → "
+             f"掃描範圍：{scope}｜股票池 {meta['universe']} 檔 → "
+             f"技術面初選 {meta['stage1']} 檔 → "
              f"深入分析 {meta['stage2']} 檔 → 上榜 {len(items)} 檔"
              f"（{len(groups)} 個產業，每產業最多 {meta['max_per_industry']} 檔）", ""]
     for g in order:

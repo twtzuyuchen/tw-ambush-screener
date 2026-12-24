@@ -22,6 +22,45 @@ from .universe import load_universe
 
 ROOT = Path(__file__).resolve().parent.parent
 
+# 產出護欄預設值（可在 config.yaml 的 output.guardrails 覆寫）。
+# 只在全市場模式（limit=0）生效：異常時在寫檔前中斷，
+# 避免用殘缺結果覆寫上一份正式結果，workflow 也會因此紅燈。
+DEFAULT_GUARDRAILS = {"min_universe": 1000, "min_price_coverage": 0.5,
+                      "min_stage2_ratio": 0.5}
+
+
+class GuardrailError(RuntimeError):
+    """全市場掃描結果異常，拒絕覆寫正式結果。"""
+
+
+def check_guardrails(*, limit, universe_size, price_count, stage1_count,
+                     finalists_count, stage2_count, coverage_ok_count,
+                     items_count, guardrails=None):
+    """檢查全市場掃描產出是否合理；異常時 raise GuardrailError。
+
+    limit>0 是手動測試模式，不套護欄（結果本來就不會進正式 docs/）。
+    """
+    if limit:
+        return
+    g = {**DEFAULT_GUARDRAILS, **(guardrails or {})}
+    problems = []
+    if universe_size < g["min_universe"]:
+        problems.append(f"股票池僅 {universe_size} 檔（低於下限 {g['min_universe']}），"
+                        "上市櫃清單可能抓取失敗")
+    if universe_size and price_count < g["min_price_coverage"] * universe_size:
+        problems.append(f"價格僅取得 {price_count}/{universe_size} 檔"
+                        f"（低於 {g['min_price_coverage']:.0%}），yfinance 可能被限流")
+    if stage1_count == 0:
+        problems.append("技術面初選 0 檔，資料或條件異常")
+    if finalists_count and stage2_count < g["min_stage2_ratio"] * finalists_count:
+        problems.append(f"深入分析僅完成 {stage2_count}/{finalists_count} 檔"
+                        f"（低於 {g['min_stage2_ratio']:.0%}），FinMind 額度可能不足")
+    if items_count == 0 and (stage2_count == 0 or coverage_ok_count == 0):
+        problems.append("上榜 0 檔且資料覆蓋異常（深入分析或覆蓋達標檔數為 0）")
+    if problems:
+        raise GuardrailError("產出護欄擋下本次結果，未覆寫正式 docs/："
+                             + "；".join(problems))
+
 
 def load_yaml(p):
     with open(p, encoding="utf-8") as f:
@@ -163,6 +202,8 @@ def branch_signal(fm, code, px, cfg):
 
 # ---------------------------------------------------------------- 主程式
 def run(limit=0):
+    if limit < 0:
+        raise ValueError(f"limit 不可為負數：{limit}")
     cfg = load_yaml(ROOT / "config.yaml")
     themes = (load_yaml(ROOT / "themes.yaml") or {}).get("themes", {})
     data_dir, docs_dir = ROOT / cfg["paths"]["data"], ROOT / cfg["paths"]["docs"]
@@ -265,11 +306,24 @@ def run(limit=0):
     n_weeks = tdcc_hist["date"].nunique() if not tdcc_hist.empty else 0
     if n_weeks < cfg["chips"]["big_holder"]["min_weeks"]:
         warnings.append(f"自行累積的集保快照僅 {n_weeks} 週（FinMind 股權分散表不可用時才會用到）")
+    full_market = not limit
+    if not full_market:
+        warnings.append(f"limit={limit} 測試執行（非全市場），結果寫入 "
+                        f"{docs_dir.name}-test/，未覆寫正式 {docs_dir.name}/ 結果")
     meta = {"generated_at": pd.Timestamp.now(tz="Asia/Taipei").strftime("%Y-%m-%d %H:%M"),
             "universe": len(uni), "stage1": len(s1), "stage2": len(done),
+            "limit": limit, "full_market": full_market,
             "finmind_calls": fm.calls, "weights": cfg["weights"],
             "max_per_industry": n_ind, "warnings": warnings}
-    report.write(items, meta, docs_dir)
+    # 護欄在寫檔前檢查：異常就中斷，舊的正式結果保持不動。
+    check_guardrails(limit=limit, universe_size=len(uni), price_count=len(px_map),
+                     stage1_count=len(s1), finalists_count=len(finalists),
+                     stage2_count=len(done), coverage_ok_count=len(ok),
+                     items_count=len(items),
+                     guardrails=oc.get("guardrails"))
+    # limit>0 的測試結果寫到 docs-test/（正式 docs/ 的同層目錄），不覆寫正式結果。
+    out_dir = docs_dir if full_market else docs_dir.parent / f"{docs_dir.name}-test"
+    report.write(items, meta, out_dir)
     log.info("完成：上榜 %d 檔，涵蓋 %d 個產業", len(items), len({i["group"] for i in items}))
     return items, meta
 

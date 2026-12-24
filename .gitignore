@@ -1,0 +1,4 @@
+# limit>0 測試執行的輸出，不進版控、不覆寫正式 docs/ 結果
+docs-test/
+__pycache__/
+.pytest_cache/

@@ -1,6 +1,6 @@
 # 台股埋伏股選股器
 
-每個交易日收盤後由 GitHub Actions 自動掃描上市櫃普通股，找出「籌碼沉澱、技術壓縮、業績落底回升、市場冷門」的股票，結果發布在 GitHub Pages。
+每週六台灣時間 10:00 由 GitHub Actions 自動掃描上市櫃普通股，找出「籌碼沉澱、技術壓縮、業績落底回升、市場冷門」的股票，結果發布在 GitHub Pages。排在週六是因為集保股權分散的週資料週五晚間才更新，掃描時用的籌碼資料最新；結果每週更新一次，不是每日更新。
 
 ## 啟用步驟
 
@@ -8,11 +8,11 @@
 2. **Settings → Secrets and variables → Actions → New repository secret**：名稱 `FINMIND_TOKEN`，值為你的 FinMind API token。（沒有也能跑，但深入分析檔數會從 100 降到 40。）
 3. **Settings → Actions → General → Workflow permissions** 選 *Read and write permissions*（讓工作流程能提交結果）。
 4. **Settings → Pages**：Source 選 *Deploy from a branch*，Branch 選 `main`、資料夾 `/docs`。
-5. **Actions → screen → Run workflow** 手動跑第一次。建議先在 `limit` 填 `200` 試跑，確認沒問題再跑全市場（約 60–90 分鐘，主要花在 FinMind 節流）。
+5. **Actions → screen → Run workflow** 手動跑第一次。建議先在 `limit` 填 `200` 試跑，確認沒問題再跑全市場（約 60–90 分鐘，主要花在 FinMind 節流）。`limit` 大於 0 是測試模式：結果只顯示在該次執行的 Summary（本機執行則寫入 `docs-test/`），不會覆寫、也不會 commit 正式的 `docs/` 結果；`limit=0` 才是全市場正式執行。
 
-之後每個交易日台灣時間 18:40 自動執行。結果網址：`https://<帳號>.github.io/<repo>/`；也可以直接看 `docs/results.md` 或每次 Actions 執行的 Summary。
+之後每週六台灣時間 10:00 自動執行（配合集保週資料週五晚間更新）。結果網址：`https://<帳號>.github.io/<repo>/`；也可以直接看 `docs/results.md` 或每次 Actions 執行的 Summary。結果檔頭會標示掃描範圍（全市場／非全市場測試）與股票池檔數。
 
-本機執行：`pip install -r requirements.txt && python -m screener.main --limit 100`；測試：`python -m pytest -q`。
+本機執行：`pip install -r requirements.txt && python -m screener.main --limit 100`（測試模式，輸出到 `docs-test/`）；不帶 `--limit` 為全市場正式執行，輸出到 `docs/`。測試：`python -m pytest -q`。
 
 ## 流程
 
@@ -20,7 +20,7 @@
 |---|---|---|
 | 一、技術面粗篩 | 全市場約 1,800 檔 | yfinance 3 年日K（還原權息） |
 | 二、深入分析 | 技術分數前 100 檔 | FinMind 逐檔：融資、法人、月營收、PER/PBR、股權分散 |
-| 三、聲量查核 | 總分前 30 檔 | Google News RSS、PTT 股板搜尋 |
+| 三、聲量查核 | 可能上榜者（每產業含備位） | Google News RSS、PTT 股板搜尋 |
 
 ## 條件對照：哪些自動化了，哪些做不到
 
@@ -55,6 +55,6 @@
 ## 已知風險
 
 - 證交所/櫃買 OpenAPI、集保 opendata 的欄位名稱偶有更動；程式用關鍵字比對欄名，失敗時會在結果頁顯示「本次執行的資料限制」，不會中斷整體流程。
-- yfinance 在 GitHub Actions 上偶爾被限流，取得率低於 50% 時會顯示警告。
+- yfinance 在 GitHub Actions 上偶爾被限流。全市場執行有產出護欄：股票池低於 1,000 檔、價格取得率低於 50%、技術面初選 0 檔、深入分析完成率低於 50%，或上榜 0 檔且資料覆蓋異常時，本次結果不會覆寫正式 `docs/`，workflow 直接紅燈，上一份結果保持不動。門檻在 `config.yaml` 的 `output.guardrails`。
 - 公開 repo 若 60 天沒有任何活動，GitHub 會暫停排程；屆時到 Actions 頁面重新啟用即可。
 - 本工具只做條件篩選，分數不是報酬預測，不構成投資建議。
